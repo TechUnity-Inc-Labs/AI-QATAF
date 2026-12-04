@@ -1,0 +1,8 @@
+{
+  "name": "lab-08-development",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-QATAF Lab 8.1: generate and review a page-object test suite for Tinker Supply",
+  "scripts": { "test": "playwright test" },
+  "devDependencies": { "@playwright/test": "1.65.2" }
+}

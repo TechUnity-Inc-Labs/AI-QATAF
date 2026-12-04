@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AI-QATAF Lab Bench</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; margin: 40px; color: #1a1a1a; }
+    h1 { color: #0072B2; }
+    input, button { font-size: 16px; padding: 6px 10px; }
+    button { background: #0072B2; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+    #greeting { margin-top: 16px; font-size: 18px; color: #007A5A; }
+  </style>
+</head>
+<body>
+  <h1>AI-QATAF Lab Bench</h1>
+  <p>Type your name and press the button.</p>
+  <label for="name">Your name</label>
+  <input id="name" type="text">
+  <button type="button" id="hello">Say hello</button>
+  <p id="greeting" role="status"></p>
+  <script>
+    document.getElementById('hello').addEventListener('click', () => {
+      const name = document.getElementById('name').value.trim() || 'tester';
+      document.getElementById('greeting').textContent =
+        'Hello, ' + name + '! Your lab bench is ready.';
+    });
+  </script>
+</body>
+</html>
