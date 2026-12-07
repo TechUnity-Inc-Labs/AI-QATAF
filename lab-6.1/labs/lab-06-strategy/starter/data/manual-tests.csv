@@ -1,0 +1,21 @@
+id,title,area,runs_per_release,minutes,business_risk,api_possible,build_hours
+MT-01,Browse the home page and see all 10 products,catalog,2,4,2,yes,2
+MT-02,Search for a product by name,search,4,5,3,yes,3
+MT-03,Filter products by category,search,2,6,2,yes,3
+MT-04,Open a product page and check price and stock,product,4,4,3,yes,2
+MT-05,Add one item to the cart,cart,8,3,5,yes,2
+MT-06,Change the quantity of a cart item,cart,6,4,4,yes,2
+MT-07,Remove an item and check the cart badge,cart,6,3,3,no,3
+MT-08,Free shipping at exactly $50.00,shipping,6,6,5,yes,2
+MT-09,Shipping of $5.99 below $50.00,shipping,6,5,5,yes,2
+MT-10,Apply the SAVE10 promo code,discount,6,6,5,yes,3
+MT-11,Reject an unknown promo code,discount,4,4,3,yes,2
+MT-12,Check out as a signed-in user,checkout,8,10,5,no,6
+MT-13,Order confirmation page shows the order number,checkout,4,5,4,no,4
+MT-14,Sign in with a valid account,sign-in,8,3,4,yes,2
+MT-15,Sign in with a wrong password,sign-in,4,3,4,yes,1
+MT-16,View past orders,orders,2,6,3,yes,3
+MT-17,Cannot buy an out-of-stock product,stock,4,5,4,yes,2
+MT-18,Cannot add more than the stock available,stock,4,6,4,yes,3
+MT-19,Page layout looks right on a phone,layout,2,15,2,no,10
+MT-20,New product photo looks sharp,layout,2,8,1,no,8

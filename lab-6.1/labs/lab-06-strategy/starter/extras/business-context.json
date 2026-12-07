@@ -1,0 +1,8 @@
+{
+  "about": "Facts the team knows that are not in any data file. Each one changes a decision and says why.",
+  "decisions": {
+    "MT-12": { "decision": "Automate at the API level now, UI later", "reason": "Checkout is being redesigned next quarter. UI tests written now would break; API tests will survive the redesign." },
+    "MT-10": { "decision": "Automate now", "reason": "Marketing will launch three new promo codes in March. Discount bugs cost money directly." },
+    "MT-19": { "decision": "Keep manual", "reason": "Layout is judged by a person on real phones. A screenshot test would fail on every redesign." }
+  }
+}

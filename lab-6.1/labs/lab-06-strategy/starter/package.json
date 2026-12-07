@@ -1,0 +1,17 @@
+{
+  "name": "lab-06-strategy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-QATAF Lab 6.1: score the Tinker Supply manual tests and build an automation backlog",
+  "scripts": {
+    "evidence": "node scripts/evidence.js",
+    "score": "node scripts/score.js",
+    "backlog": "node scripts/open.js",
+    "weights:risk": "node scripts/use-weights.js risk-first",
+    "weights:balanced": "node scripts/use-weights.js balanced",
+    "context": "node scripts/add-context.js",
+    "compare": "node scripts/compare.js",
+    "approve": "node scripts/approve.js",
+    "reset": "node scripts/reset.js"
+  }
+}
