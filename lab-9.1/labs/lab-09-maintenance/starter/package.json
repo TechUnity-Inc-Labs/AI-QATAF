@@ -1,0 +1,19 @@
+{
+  "name": "lab-09-maintenance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-QATAF Lab 9.1: watch a self-healing locator repair a test, and catch the heal that hides a defect",
+  "scripts": {
+    "test": "playwright test",
+    "break:search": "node scripts/run-with-bug.js relabel-search",
+    "break:checkout": "node scripts/run-with-bug.js rename-submit",
+    "mode": "node scripts/rules.js mode",
+    "protect": "node scripts/rules.js protect",
+    "heals": "node scripts/heals.js",
+    "approve": "node scripts/decide.js approved",
+    "reject": "node scripts/decide.js rejected",
+    "report": "playwright show-report",
+    "reset": "node scripts/reset.js"
+  },
+  "devDependencies": { "@playwright/test": "1.65.2" }
+}

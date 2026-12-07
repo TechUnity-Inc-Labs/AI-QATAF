@@ -1,0 +1,20 @@
+[
+  {
+    "key": "shop.searchBox",
+    "from": "#search",
+    "to": "#find",
+    "decision": "approved",
+    "reason": "Label changed to Find products; same search box",
+    "by": "reviewer",
+    "date": "2026-12-05"
+  },
+  {
+    "key": "checkout.placeOrder",
+    "from": "#place-order",
+    "to": "#save-order",
+    "decision": "rejected",
+    "reason": "Save order only saves a draft. This is a defect, not a rename",
+    "by": "reviewer",
+    "date": "2026-12-05"
+  }
+]

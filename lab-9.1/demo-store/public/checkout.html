@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Tinker Supply</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="checkout">
+  <header class="top">
+    <a class="brand" href="/">Tinker Supply</a>
+    <nav aria-label="Main">
+      <a href="/">Shop</a>
+      <a href="/orders">My orders</a>
+      <a href="/cart">Cart <span id="cart-count" class="badge" aria-label="Items in cart">0</span></a>
+      <span id="user-area"><a href="/login">Sign in</a></span>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Checkout</h1>
+    <div class="two-col">
+      <form id="checkout-form" class="stack" novalidate>
+        <h2>Shipping details</h2>
+        <label for="fullName">Full name</label>
+        <input id="fullName" name="fullName" autocomplete="name" aria-describedby="fullName-error">
+        <p id="fullName-error" class="field-error"></p>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+        <p id="email-error" class="field-error"></p>
+        <label for="address">Street address</label>
+        <input id="address" name="address" autocomplete="street-address" aria-describedby="address-error">
+        <p id="address-error" class="field-error"></p>
+        <label for="zip">ZIP code</label>
+        <input id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" aria-describedby="zip-error">
+        <p id="zip-error" class="field-error"></p>
+        <button type="submit" id="place-order">Place order</button>
+      </form>
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Order summary</h2>
+        <dl id="summary" class="summary" aria-label="Order summary"></dl>
+      </section>
+    </div>
+    <p id="status" role="status" class="status"></p>
+    <p id="error" role="alert" class="error"></p>
+  </main>
+  <footer class="foot">Tinker Supply is a demo store for the AI-QATAF Practitioner Labs. Nothing here is for sale.</footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "mode": "report",
+  "minScore": 0.7,
+  "critical": [
+    "checkout.placeOrder"
+  ]
+}

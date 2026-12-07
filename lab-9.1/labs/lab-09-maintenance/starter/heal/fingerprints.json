@@ -1,0 +1,33 @@
+{
+  "_note": "What the healer remembers about each element. Recorded on the normal Tinker Supply store.",
+  "shop.searchBox": {
+    "selector": "#search",
+    "page": "/",
+    "tag": "input",
+    "type": "search",
+    "name": "Search products",
+    "form": "search-form",
+    "heading": "Shop tools",
+    "index": 0
+  },
+  "shop.searchButton": {
+    "selector": "#search-form button[type=submit]",
+    "page": "/",
+    "tag": "button",
+    "type": "submit",
+    "name": "Search",
+    "form": "search-form",
+    "heading": "Shop tools",
+    "index": 0
+  },
+  "checkout.placeOrder": {
+    "selector": "#place-order",
+    "page": "/checkout",
+    "tag": "button",
+    "type": "submit",
+    "name": "Place order",
+    "form": "checkout-form",
+    "heading": "Shipping details",
+    "index": 0
+  }
+}

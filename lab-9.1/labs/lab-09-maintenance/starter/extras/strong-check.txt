@@ -1,0 +1,5 @@
+Replace the two lines under "WEAK CHECK" in tests/checkout.spec.ts with these three lines:
+
+  // STRONG CHECK: an order was really placed.
+  await expect(page.getByRole('heading', { name: 'Thank you for your order' })).toBeVisible();
+  await expect(page.locator('#order-number')).toHaveText(/^TS-\d{4}$/);
