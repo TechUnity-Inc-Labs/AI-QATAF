@@ -1,0 +1,10 @@
+{
+  "by": "coding assistant",
+  "prompt": "P-ESC-1 v1 (analysis step)",
+  "symptom": "After a customer removes an item on the cart page, the cart badge in the header keeps the old count until the next page load.",
+  "likelyCause": "The cart page stopped updating the badge after a remove in release 2.3. The server's cart is right; only the header is wrong.",
+  "journey": "J6 Remove an item from the cart",
+  "whyMissed": "No test in tests/ removes an item. KB-007 records the same kind of defect in 2025 and a test that checks it (store-tests/tests/ui/shop.spec.ts), but KB-012 shows store-tests no longer runs in the release pipeline.",
+  "suggestedTest": "Add two products, remove one, assert the badge shows the new count (ai/test-INC-214.spec.ts).",
+  "confidence": "medium: check the cause against the code change in release 2.3"
+}

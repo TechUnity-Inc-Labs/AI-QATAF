@@ -1,0 +1,21 @@
+{
+  "name": "lab-17-improve",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-QATAF Lab 17.1: turn an escaped defect and a real user journey into tests, and keep the lesson in a knowledge base",
+  "scripts": {
+    "test": "node scripts/run-tests.js",
+    "incident": "node scripts/incident.js",
+    "escaped": "node scripts/escaped.js",
+    "analyze": "node scripts/analyze.js",
+    "kb": "node scripts/kb.js",
+    "draft": "node scripts/draft.js",
+    "reproduce": "node scripts/reproduce.js",
+    "journeys": "node scripts/journeys.js",
+    "scorecard": "node scripts/scorecard.js",
+    "reset": "node scripts/reset.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "aiqataf-demo-store",
+  "version": "1.0.0",
+  "description": "Tinker Supply: the demo web store used by the AI-QATAF Practitioner Labs",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=20" }
+}
