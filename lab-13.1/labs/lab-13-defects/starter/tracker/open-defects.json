@@ -1,0 +1,32 @@
+{
+  "about": "Open defects already in the team's tracker, before this morning.",
+  "open": [
+    {
+      "id": "BUG-225",
+      "title": "Search takes several seconds on a slow connection",
+      "description": "Customers on mobile report that search results appear slowly, sometimes after three seconds or more.",
+      "reportedBy": "Customer support",
+      "opened": "2026-11-21",
+      "severity": "minor",
+      "tests": []
+    },
+    {
+      "id": "BUG-228",
+      "title": "SAVE10 discount shown in the wrong place in the cart summary",
+      "description": "With promo code SAVE10 applied, the discount line in the cart summary appears below the sales tax line, so customers think tax is charged before the discount. The discount amount itself is correct.",
+      "reportedBy": "QA (exploratory testing)",
+      "opened": "2026-11-25",
+      "severity": "minor",
+      "tests": []
+    },
+    {
+      "id": "BUG-231",
+      "title": "Cart count in the header does not change after removing items",
+      "description": "A customer removed all items from the cart, but the header still showed 3 items in the cart until the page was reloaded.",
+      "reportedBy": "Customer support",
+      "opened": "2026-11-28",
+      "severity": "minor",
+      "tests": []
+    }
+  ]
+}

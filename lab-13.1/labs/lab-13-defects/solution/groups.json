@@ -1,0 +1,193 @@
+{
+  "mergeAt": 0.3,
+  "oldMatchesSuggestOnly": true,
+  "groups": [
+    {
+      "id": "G1",
+      "key": "badge",
+      "drafts": [
+        "D-01",
+        "D-03"
+      ],
+      "failures": [
+        "F-01",
+        "F-03"
+      ],
+      "title": "Cart badge keeps showing 3 items after the last item is removed",
+      "bestMatch": {
+        "id": "BUG-231",
+        "similarity": 0.44
+      },
+      "status": "LINKED",
+      "match": "BUG-231",
+      "severity": {
+        "ai": "minor",
+        "confidence": 0.81,
+        "policy": "minor",
+        "why": "default for a visible defect",
+        "final": "minor"
+      },
+      "cause": {
+        "suggestions": [
+          [
+            "The header cart count is not refreshed after an item is removed",
+            "demo-store/public/app.js",
+            58
+          ],
+          [
+            "The cart API returns the old item count after a remove",
+            "demo-store/server.js",
+            27
+          ],
+          [
+            "The test reads the badge before the page updates",
+            "store-tests/tests/ui/shop.spec.ts",
+            15
+          ]
+        ],
+        "topRight": true
+      }
+    },
+    {
+      "id": "G2",
+      "key": "checkout",
+      "drafts": [
+        "D-02",
+        "D-08",
+        "D-09"
+      ],
+      "failures": [
+        "F-02",
+        "F-08",
+        "F-09"
+      ],
+      "title": "Place order button missing on checkout page",
+      "bestMatch": {
+        "id": "BUG-231",
+        "similarity": 0.07
+      },
+      "status": "NEW",
+      "match": null,
+      "severity": {
+        "ai": "critical",
+        "confidence": 0.88,
+        "policy": "critical",
+        "why": "customers cannot complete an order",
+        "final": "critical"
+      },
+      "cause": {
+        "suggestions": [
+          [
+            "The test's locator is out of date: the button was renamed, so the test needs updating",
+            "store-tests/tests/ui/checkout.spec.ts",
+            62
+          ],
+          [
+            "The checkout button now saves a draft instead of placing the order",
+            "demo-store/public/checkout.html, demo-store/server.js",
+            30
+          ],
+          [
+            "The checkout page loads too slowly for the test",
+            "demo-store/public/checkout.html",
+            8
+          ]
+        ],
+        "topRight": false
+      }
+    },
+    {
+      "id": "G3",
+      "key": "shipping",
+      "drafts": [
+        "D-04",
+        "D-06"
+      ],
+      "failures": [
+        "F-04",
+        "F-06"
+      ],
+      "title": "Order of exactly $50.00 is charged shipping",
+      "bestMatch": {
+        "id": "BUG-228",
+        "similarity": 0.06
+      },
+      "status": "NEW",
+      "match": null,
+      "severity": {
+        "ai": "minor",
+        "confidence": 0.64,
+        "policy": "major",
+        "why": "customers are charged the wrong amount",
+        "final": "major"
+      },
+      "cause": {
+        "suggestions": [
+          [
+            "The free-shipping check uses > instead of >= at $50.00",
+            "demo-store/server.js",
+            64
+          ],
+          [
+            "The test cart does not add up to exactly $50.00",
+            "store-tests/tests/api/cart.spec.ts",
+            22
+          ],
+          [
+            "Product prices changed in the seed data",
+            "demo-store/data/seed.json",
+            14
+          ]
+        ],
+        "topRight": true
+      }
+    },
+    {
+      "id": "G4",
+      "key": "promo",
+      "drafts": [
+        "D-05",
+        "D-07"
+      ],
+      "failures": [
+        "F-05",
+        "F-07"
+      ],
+      "title": "SAVE10 discount is 10 cents too low",
+      "bestMatch": {
+        "id": "BUG-228",
+        "similarity": 0.33
+      },
+      "status": "NEW",
+      "match": null,
+      "rejected": "BUG-228",
+      "severity": {
+        "ai": "minor",
+        "confidence": 0.71,
+        "policy": "major",
+        "why": "customers are charged the wrong amount",
+        "final": "major"
+      },
+      "cause": {
+        "suggestions": [
+          [
+            "The discount is rounded down to 10 cents instead of to the nearest cent",
+            "demo-store/server.js",
+            71
+          ],
+          [
+            "The promo code is matched without ignoring case",
+            "demo-store/server.js",
+            18
+          ],
+          [
+            "The test expects the wrong rounding",
+            "store-tests/tests/api/cart.spec.ts",
+            11
+          ]
+        ],
+        "topRight": true
+      }
+    }
+  ]
+}

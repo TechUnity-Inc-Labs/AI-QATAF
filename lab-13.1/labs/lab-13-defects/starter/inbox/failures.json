@@ -1,0 +1,118 @@
+{
+  "about": "Application failures from the last three nights, already confirmed by the Domain 7 triage (Lab 12.1). The error text is real Playwright output from the 24 reference tests run against Tinker Supply with each defect switched on. Traces and screenshots stay in the pipeline's storage; the evidence field gives their names.",
+  "failures": [
+    {
+      "id": "F-01",
+      "night": "2026-12-03",
+      "branch": "feature/cart-badge",
+      "author": "Tom",
+      "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+      "label": "application",
+      "error": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByLabel('Items in cart')\nExpected: \"0\"\nReceived: \"3\"\nTimeout:  5000ms\n\n  14 × locator resolved to <span class=\"badge\" id=\"cart-count\" aria-label=\"Items in cart\">3</span>\n     - unexpected value \"3\"\n\n> 42 |   await expect(page.getByLabel('Items in cart')).toHaveText('0');",
+      "evidence": {
+        "trace": "evidence/F-01/trace.zip",
+        "screenshot": "evidence/F-01/test-failed-1.png"
+      }
+    },
+    {
+      "id": "F-02",
+      "night": "2026-12-03",
+      "branch": "feature/checkout-drafts",
+      "author": "Lena",
+      "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+      "label": "application",
+      "error": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Place order' })\n\n> 23 | await page.getByRole('button', { name: 'Place order' }).click();",
+      "evidence": {
+        "trace": "evidence/F-02/trace.zip",
+        "screenshot": "evidence/F-02/test-failed-1.png"
+      }
+    },
+    {
+      "id": "F-03",
+      "night": "2026-12-04",
+      "branch": "feature/cart-badge",
+      "author": "Tom",
+      "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+      "label": "application",
+      "error": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByLabel('Items in cart')\nExpected: \"0\"\nReceived: \"3\"\nTimeout:  5000ms\n\n  14 × locator resolved to <span class=\"badge\" id=\"cart-count\" aria-label=\"Items in cart\">3</span>\n     - unexpected value \"3\"\n\n> 42 |   await expect(page.getByLabel('Items in cart')).toHaveText('0');",
+      "evidence": {
+        "trace": "evidence/F-03/trace.zip",
+        "screenshot": "evidence/F-03/test-failed-1.png"
+      }
+    },
+    {
+      "id": "F-04",
+      "night": "2026-12-04",
+      "branch": "feature/free-shipping-refactor",
+      "author": "Marco",
+      "test": "api/cart.spec.ts > ships free at exactly $50.00",
+      "label": "application",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 0\nReceived: 5.99\n\n  17 |   const { summary } = await (await request.post('/api/cart/items', { data: { productId: 'p8', qty: 4 } })).json(); // 37.00\n  18 |   expect(summary.subtotal).toBe(50);\n> 19 |   expect(summary.shipping).toBe(0);",
+      "evidence": {
+        "trace": "evidence/F-04/trace.zip"
+      }
+    },
+    {
+      "id": "F-05",
+      "night": "2026-12-04",
+      "branch": "feature/promo-rounding",
+      "author": "Priya",
+      "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+      "label": "application",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 2.5\nReceived: 2.4\n\n  24 |   const { summary, promo } = await (await request.post('/api/cart/promo', { data: { code: 'save10' } })).json();\n  25 |   expect(promo).toBe('SAVE10');\n> 26 |   expect(summary.discount).toBe(2.5); // 10% of 24.99 = 2.499, rounded to 2.50",
+      "evidence": {
+        "trace": "evidence/F-05/trace.zip"
+      }
+    },
+    {
+      "id": "F-06",
+      "night": "2026-12-05",
+      "branch": "feature/free-shipping-refactor",
+      "author": "Marco",
+      "test": "api/cart.spec.ts > ships free at exactly $50.00",
+      "label": "application",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 0\nReceived: 5.99\n\n  17 |   const { summary } = await (await request.post('/api/cart/items', { data: { productId: 'p8', qty: 4 } })).json(); // 37.00\n  18 |   expect(summary.subtotal).toBe(50);\n> 19 |   expect(summary.shipping).toBe(0);",
+      "evidence": {
+        "trace": "evidence/F-06/trace.zip"
+      }
+    },
+    {
+      "id": "F-07",
+      "night": "2026-12-05",
+      "branch": "feature/promo-rounding",
+      "author": "Priya",
+      "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+      "label": "application",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 2.5\nReceived: 2.4\n\n  24 |   const { summary, promo } = await (await request.post('/api/cart/promo', { data: { code: 'save10' } })).json();\n  25 |   expect(promo).toBe('SAVE10');\n> 26 |   expect(summary.discount).toBe(2.5); // 10% of 24.99 = 2.499, rounded to 2.50",
+      "evidence": {
+        "trace": "evidence/F-07/trace.zip"
+      }
+    },
+    {
+      "id": "F-08",
+      "night": "2026-12-05",
+      "branch": "feature/checkout-drafts",
+      "author": "Lena",
+      "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+      "label": "application",
+      "error": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Place order' })\n\n> 23 | await page.getByRole('button', { name: 'Place order' }).click();",
+      "evidence": {
+        "trace": "evidence/F-08/trace.zip",
+        "screenshot": "evidence/F-08/test-failed-1.png"
+      }
+    },
+    {
+      "id": "F-09",
+      "night": "2026-12-05",
+      "branch": "feature/checkout-drafts",
+      "author": "Lena",
+      "test": "ui/checkout.spec.ts > checkout shows field errors",
+      "label": "application",
+      "error": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Place order' })\n\n> 41 | await page.getByRole('button', { name: 'Place order' }).click();",
+      "evidence": {
+        "trace": "evidence/F-09/trace.zip",
+        "screenshot": "evidence/F-09/test-failed-1.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "lab-13-defects",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-QATAF Lab 13.1: turn confirmed failures into deduplicated, evidence-rich defects and review AI severity and root-cause suggestions",
+  "scripts": {
+    "inbox": "node scripts/inbox.js",
+    "draft": "node scripts/draft.js",
+    "evidence": "node scripts/evidence.js",
+    "redraft": "node scripts/redraft.js",
+    "dedupe": "node scripts/dedupe.js",
+    "rule": "node scripts/rule.js",
+    "accept": "node scripts/decide.js accept",
+    "reject": "node scripts/decide.js reject",
+    "severity": "node scripts/severity.js",
+    "cause": "node scripts/cause.js",
+    "file": "node scripts/file.js",
+    "reset": "node scripts/reset.js"
+  }
+}

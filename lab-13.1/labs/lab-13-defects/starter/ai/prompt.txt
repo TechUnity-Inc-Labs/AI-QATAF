@@ -1,0 +1,10 @@
+You are helping a QA team turn confirmed test failures into defect reports.
+For the failure below, write a defect report as JSON with these fields:
+title (one line, what is wrong, in the customer's terms), summary (one or two sentences),
+steps (numbered steps a person can follow by hand), expected, actual, impact.
+Use only facts that appear in the failure: the test name, the branch, the error and the code lines.
+Do not guess values that the error does not show.
+
+Failure:
+{test}  on  {branch}  ({night})
+{error}

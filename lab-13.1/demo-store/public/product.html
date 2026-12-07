@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | Tinker Supply</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="product">
+  <header class="top">
+    <a class="brand" href="/">Tinker Supply</a>
+    <nav aria-label="Main">
+      <a href="/">Shop</a>
+      <a href="/orders">My orders</a>
+      <a href="/cart">Cart <span id="cart-count" class="badge" aria-label="Items in cart">0</span></a>
+      <span id="user-area"><a href="/login">Sign in</a></span>
+    </nav>
+  </header>
+  <main id="main">
+    <article id="product" class="detail" aria-busy="true">
+      <h1 id="product-name">Loading...</h1>
+      <p id="product-category" class="muted"></p>
+      <p id="product-description"></p>
+      <p class="price" id="product-price"></p>
+      <p id="product-stock"></p>
+      <form id="add-form" class="toolbar">
+        <label for="qty">Quantity</label>
+        <input id="qty" name="qty" type="number" min="1" max="10" value="1">
+        <button type="submit" id="add-button">Add to cart</button>
+      </form>
+      <p id="status" role="status" class="status"></p>
+      <p id="error" role="alert" class="error"></p>
+      <p><a href="/">Back to the shop</a></p>
+    </article>
+  </main>
+  <footer class="foot">Tinker Supply is a demo store for the AI-QATAF Practitioner Labs. Nothing here is for sale.</footer>
+</body>
+</html>

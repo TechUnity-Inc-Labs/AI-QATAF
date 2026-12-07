@@ -1,0 +1,32 @@
+{
+  "about": "What the triage lead decided this morning after reading every draft and the tracker. The scripts never use this file to make decisions; npm run dedupe and npm run cause compare with it.",
+  "groups": {
+    "badge": [
+      "F-01",
+      "F-03"
+    ],
+    "shipping": [
+      "F-04",
+      "F-06"
+    ],
+    "promo": [
+      "F-05",
+      "F-07"
+    ],
+    "checkout": [
+      "F-02",
+      "F-08",
+      "F-09"
+    ]
+  },
+  "duplicateOf": {
+    "badge": "BUG-231",
+    "shipping": null,
+    "promo": null,
+    "checkout": null
+  },
+  "notes": {
+    "badge": "Same defect as BUG-231, reported by customer support on November 28. Link the failures; do not file a new defect.",
+    "promo": "Not BUG-228. BUG-228 is about the order of the rows in the cart summary; the amounts there are correct. This is a new defect: the amount is wrong."
+  }
+}
