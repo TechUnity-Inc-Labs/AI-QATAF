@@ -1,0 +1,103 @@
+{
+  "file": "29a8dc3fa511",
+  "killed": 9,
+  "equivalent": {
+    "M10": "cents() and Math.round(x*100)/100 give the same result"
+  },
+  "total": 10,
+  "score": 100,
+  "results": [
+    {
+      "id": "M01",
+      "requirement": "R3",
+      "what": "free shipping starts above $50 instead of at $50",
+      "status": "KILLED",
+      "killedBy": [
+        "T3"
+      ]
+    },
+    {
+      "id": "M02",
+      "requirement": "R2",
+      "what": "shipping costs $6.99 instead of $5.99",
+      "status": "KILLED",
+      "killedBy": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "M03",
+      "requirement": "R4",
+      "what": "tax is 7% instead of 8%",
+      "status": "KILLED",
+      "killedBy": [
+        "T1",
+        "T2",
+        "T4"
+      ]
+    },
+    {
+      "id": "M04",
+      "requirement": "R4",
+      "what": "tax is charged before the discount",
+      "status": "KILLED",
+      "killedBy": [
+        "T4"
+      ]
+    },
+    {
+      "id": "M05",
+      "requirement": "R5",
+      "what": "the discount is rounded down to 10 cents",
+      "status": "KILLED",
+      "killedBy": [
+        "T5"
+      ]
+    },
+    {
+      "id": "M06",
+      "requirement": "R6",
+      "what": "a customer can buy 11 of an item",
+      "status": "KILLED",
+      "killedBy": [
+        "T6"
+      ]
+    },
+    {
+      "id": "M07",
+      "requirement": "R6",
+      "what": "a quantity of 0 is accepted",
+      "status": "KILLED",
+      "killedBy": [
+        "T7"
+      ]
+    },
+    {
+      "id": "M08",
+      "requirement": "R2",
+      "what": "the total leaves out shipping",
+      "status": "KILLED",
+      "killedBy": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "M09",
+      "requirement": "R5",
+      "what": "promo codes become case-sensitive",
+      "status": "KILLED",
+      "killedBy": [
+        "T5"
+      ]
+    },
+    {
+      "id": "M10",
+      "requirement": "R5",
+      "what": "the amount after discount is rounded with a different formula",
+      "status": "EQUIVALENT",
+      "killedBy": []
+    }
+  ]
+}

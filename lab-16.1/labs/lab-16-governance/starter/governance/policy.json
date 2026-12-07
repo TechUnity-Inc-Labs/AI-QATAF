@@ -1,0 +1,8 @@
+{
+  "note": "The team's policy for AI-generated tests. npm run approve checks every rule before a person's approval is recorded.",
+  "reviewGateMustPass": true,
+  "minimumMutationScorePercent": 80,
+  "provenanceHeaderRequired": true,
+  "approverMustBeAPerson": true,
+  "auditTrailMustVerify": true
+}
