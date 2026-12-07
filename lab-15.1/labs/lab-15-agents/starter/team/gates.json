@@ -1,0 +1,11 @@
+{
+  "note": "The team's approval gates. An agent's work goes on only when its gate passes and a person approves it.",
+  "planGate": {
+    "everyScenarioTracesToARequirement": true
+  },
+  "patchGate": {
+    "noAssertionRemoved": true,
+    "noChangeToTextTheRequirementsQuote": true,
+    "onlyAllowedFolders": true
+  }
+}

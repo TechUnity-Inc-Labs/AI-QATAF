@@ -1,0 +1,19 @@
+{
+  "id": "H-01",
+  "test": "S2 a guest is sent to sign in",
+  "whenStore": "normal",
+  "tokens": 9800,
+  "diagnosis": "The heading on the sign-in page is \"Sign in\", not \"Log in\". The page works; the generated locator guessed the wrong name.",
+  "edits": [
+    {
+      "file": "tests/orders.spec.ts",
+      "find": "getByRole('heading', { name: 'Log in' })",
+      "replace": "getByRole('heading', { name: 'Sign in' })",
+      "denied": false
+    }
+  ],
+  "gate": {
+    "result": "pass",
+    "reasons": []
+  }
+}

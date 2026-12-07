@@ -1,0 +1,5 @@
+{
+  "note": "Illustrative prices and limits, for the cost lines in the activity log. Check your own provider's prices.",
+  "dollarsPerMillionTokens": 6.00,
+  "tokenBudgetPerStory": 100000
+}

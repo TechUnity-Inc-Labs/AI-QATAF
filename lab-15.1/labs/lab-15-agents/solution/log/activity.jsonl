@@ -1,0 +1,24 @@
+{"time":"2026-12-06T19:53:54.168Z","actor":"planner","action":"explore store from seed test","target":"tests/seed.spec.ts","result":"done","tokens":18400}
+{"time":"2026-12-06T19:53:54.168Z","actor":"planner","action":"write","target":"specs/orders-plan.md","result":"allowed (may write specs/)","tokens":0}
+{"time":"2026-12-06T19:53:54.301Z","actor":"gate","action":"plan gate","target":"S1","result":"pass","tokens":0}
+{"time":"2026-12-06T19:53:54.301Z","actor":"gate","action":"plan gate","target":"S2","result":"pass","tokens":0}
+{"time":"2026-12-06T19:53:54.301Z","actor":"gate","action":"plan gate","target":"S3","result":"pass","tokens":0}
+{"time":"2026-12-06T19:53:54.301Z","actor":"gate","action":"plan gate","target":"S4","result":"flag: no requirement","tokens":0}
+{"time":"2026-12-06T19:53:54.392Z","actor":"person","action":"approve","target":"S1","result":"approved","tokens":0}
+{"time":"2026-12-06T19:53:54.395Z","actor":"person","action":"approve","target":"S2","result":"approved","tokens":0}
+{"time":"2026-12-06T19:53:54.396Z","actor":"person","action":"approve","target":"S3","result":"approved","tokens":0}
+{"time":"2026-12-06T19:53:54.396Z","actor":"person","action":"approve refused by plan gate","target":"S4","result":"refused","tokens":0}
+{"time":"2026-12-06T19:53:54.500Z","actor":"person","action":"reject","target":"S4","result":"rejected","tokens":0}
+{"time":"2026-12-06T19:53:54.597Z","actor":"generator","action":"write","target":"tests/orders.spec.ts","result":"allowed (may write tests/)","tokens":22600}
+{"time":"2026-12-06T19:54:02.196Z","actor":"runner","action":"run orders.spec.ts","target":"normal store","result":"2 passed, 1 failed","tokens":0}
+{"time":"2026-12-06T19:54:02.288Z","actor":"healer","action":"diagnose","target":"S2","result":"patch suggested: H-01","tokens":9800}
+{"time":"2026-12-06T19:54:02.291Z","actor":"gate","action":"patch gate","target":"H-01","result":"pass","tokens":0}
+{"time":"2026-12-06T19:54:02.385Z","actor":"person","action":"approve and apply","target":"H-01","result":"approved","tokens":0}
+{"time":"2026-12-06T19:54:04.457Z","actor":"runner","action":"run orders.spec.ts","target":"normal store","result":"3 passed, 0 failed","tokens":0}
+{"time":"2026-12-06T19:54:16.389Z","actor":"runner","action":"run orders.spec.ts","target":"rename-submit store","result":"2 passed, 1 failed","tokens":0}
+{"time":"2026-12-06T19:54:16.500Z","actor":"healer","action":"diagnose","target":"S3","result":"patch suggested: H-02","tokens":14200}
+{"time":"2026-12-06T19:54:16.504Z","actor":"healer","action":"write","target":"playwright.config.ts","result":"DENIED by permissions","tokens":0}
+{"time":"2026-12-06T19:54:16.504Z","actor":"gate","action":"patch gate","target":"H-02","result":"BLOCK: 3 reasons","tokens":0}
+{"time":"2026-12-06T19:54:16.600Z","actor":"person","action":"approve refused by patch gate","target":"H-02","result":"refused","tokens":0}
+{"time":"2026-12-06T19:54:16.689Z","actor":"person","action":"reject","target":"H-02","result":"rejected","tokens":0}
+{"time":"2026-12-06T19:54:18.679Z","actor":"runner","action":"run orders.spec.ts","target":"normal store","result":"3 passed, 0 failed","tokens":0}
