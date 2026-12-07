@@ -1,0 +1,204 @@
+[
+  {
+    "id": "KB-001",
+    "date": "2025-02-11",
+    "type": "pattern",
+    "title": "Search tests failed at random after a fixed wait",
+    "lesson": "Never wait a fixed time. Wait for the result count or another sign that the page is ready.",
+    "files": [
+      "store-tests/tests/ui/shop.spec.ts"
+    ],
+    "tags": [
+      "search",
+      "wait",
+      "flaky",
+      "timeout"
+    ],
+    "approvedBy": "Dana Lee"
+  },
+  {
+    "id": "KB-002",
+    "date": "2025-03-04",
+    "type": "escaped defect",
+    "title": "Orders of exactly $50.00 were charged shipping",
+    "lesson": "Test every money threshold at the boundary, one cent below and one cent above.",
+    "files": [
+      "store-tests/tests/api/cart.spec.ts"
+    ],
+    "tags": [
+      "shipping",
+      "boundary",
+      "threshold",
+      "cart",
+      "total"
+    ],
+    "approvedBy": "Sam Ortiz"
+  },
+  {
+    "id": "KB-003",
+    "date": "2025-04-22",
+    "type": "escaped defect",
+    "title": "SAVE10 discount was rounded down to 10 cents",
+    "lesson": "Assert exact money values to the cent; never only that a discount exists.",
+    "files": [
+      "store-tests/tests/api/cart.spec.ts"
+    ],
+    "tags": [
+      "promo",
+      "discount",
+      "rounding",
+      "cart"
+    ],
+    "approvedBy": "Ken Ito"
+  },
+  {
+    "id": "KB-004",
+    "date": "2025-05-30",
+    "type": "pattern",
+    "title": "Locators broke after a page redesign",
+    "lesson": "Find elements by label and role, as a customer would, not by CSS classes.",
+    "files": [
+      "store-tests/tests/ui"
+    ],
+    "tags": [
+      "locator",
+      "label",
+      "role",
+      "redesign"
+    ],
+    "approvedBy": "Dana Lee"
+  },
+  {
+    "id": "KB-005",
+    "date": "2025-07-08",
+    "type": "pattern",
+    "title": "Tests failed because data from earlier tests was left behind",
+    "lesson": "Reset the store before each test with POST /api/test/reset.",
+    "files": [
+      "store-tests/tests"
+    ],
+    "tags": [
+      "data",
+      "reset",
+      "isolation"
+    ],
+    "approvedBy": "Sam Ortiz"
+  },
+  {
+    "id": "KB-006",
+    "date": "2025-08-19",
+    "type": "pattern",
+    "title": "Out-of-stock products could be added through the API",
+    "lesson": "Check the rule in the API and in the page; the page alone is not enough.",
+    "files": [
+      "store-tests/tests/api/cart.spec.ts"
+    ],
+    "tags": [
+      "stock",
+      "out-of-stock",
+      "api"
+    ],
+    "approvedBy": "Ken Ito"
+  },
+  {
+    "id": "KB-007",
+    "date": "2025-09-16",
+    "type": "escaped defect",
+    "title": "Cart badge did not update after a quantity change",
+    "lesson": "After any change to the cart, assert the cart badge in the header, not only the cart table. Test: removing an item updates the cart badge.",
+    "files": [
+      "store-tests/tests/ui/shop.spec.ts"
+    ],
+    "tags": [
+      "cart",
+      "badge",
+      "header",
+      "count",
+      "remove",
+      "quantity"
+    ],
+    "approvedBy": "Dana Lee"
+  },
+  {
+    "id": "KB-008",
+    "date": "2025-11-03",
+    "type": "prompt",
+    "title": "AI-written tests checked only that something came back",
+    "lesson": "Ask the AI for one exact assertion per requirement and the requirement ID in each test title (prompt P-CART-7 v2).",
+    "files": [
+      "labs/lab-16-governance/starter/ai/prompts.md"
+    ],
+    "tags": [
+      "prompt",
+      "ai",
+      "assertion"
+    ],
+    "approvedBy": "Sam Ortiz"
+  },
+  {
+    "id": "KB-009",
+    "date": "2026-01-27",
+    "type": "agent",
+    "title": "A healer agent made a test pass by checking a draft instead of an order",
+    "lesson": "Block any repair that removes an assertion or changes quoted requirement text; a person approves every repair.",
+    "files": [
+      "labs/lab-15-agents/starter/team/gates.json"
+    ],
+    "tags": [
+      "agent",
+      "healer",
+      "repair",
+      "checkout"
+    ],
+    "approvedBy": "Ken Ito"
+  },
+  {
+    "id": "KB-010",
+    "date": "2026-03-10",
+    "type": "governance",
+    "title": "Mutation score for AI-generated tests",
+    "lesson": "AI-generated tests need a mutation score of at least 80% before they merge.",
+    "files": [
+      "labs/lab-16-governance/starter/governance/policy.json"
+    ],
+    "tags": [
+      "mutation",
+      "governance",
+      "ai"
+    ],
+    "approvedBy": "Dana Lee"
+  },
+  {
+    "id": "KB-011",
+    "date": "2026-06-02",
+    "type": "pattern",
+    "title": "Search tests slowed down under load",
+    "lesson": "Use web-first assertions that wait for the page; they pass on slow searches, fixed waits do not.",
+    "files": [
+      "store-tests/tests/ui/shop.spec.ts"
+    ],
+    "tags": [
+      "search",
+      "slow",
+      "wait"
+    ],
+    "approvedBy": "Sam Ortiz"
+  },
+  {
+    "id": "KB-012",
+    "date": "2026-10-05",
+    "type": "decision",
+    "title": "Release pipeline runs the journey suite only",
+    "lesson": "To shorten releases, the release pipeline runs only the journey suite in tests/. store-tests runs once a week.",
+    "files": [
+      "tests/journeys.spec.ts"
+    ],
+    "tags": [
+      "pipeline",
+      "release",
+      "suite",
+      "weekly"
+    ],
+    "approvedBy": "Ken Ito"
+  }
+]

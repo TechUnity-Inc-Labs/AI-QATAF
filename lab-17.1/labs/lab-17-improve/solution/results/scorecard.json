@@ -1,0 +1,27 @@
+{
+  "met": 4,
+  "of": 4,
+  "rows": [
+    {
+      "item": "Escaped defect INC-214 has a test that reproduces it",
+      "met": true,
+      "detail": "fails on 2.3, passes on 2.3.1"
+    },
+    {
+      "item": "The test runs in the release suite, and the suite passes",
+      "met": true,
+      "detail": "last npm test: 6 passed, 0 failed"
+    },
+    {
+      "item": "Journey coverage is at least 80%",
+      "met": true,
+      "detail": "58% for the original suite, 97% now"
+    },
+    {
+      "item": "The lesson is in the knowledge base, linked to the test",
+      "met": true,
+      "detail": "KB-013, approved by Dana Lee"
+    }
+  ],
+  "nextGap": "J7"
+}

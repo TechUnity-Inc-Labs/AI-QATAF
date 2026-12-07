@@ -1,0 +1,82 @@
+[
+  {
+    "time": "2026-12-06T20:40:12.507Z",
+    "label": "test",
+    "store": "release 2.3.1 (fixed)",
+    "files": [
+      "tests/journeys.spec.ts"
+    ],
+    "passed": 4,
+    "failed": [],
+    "tests": [
+      "T1 a customer searches and adds a product to the cart @J1",
+      "T2 a signed-in customer places an order @J2",
+      "T3 a customer applies the SAVE10 promo code @J4",
+      "T4 a search that finds nothing says so @J5"
+    ]
+  },
+  {
+    "time": "2026-12-06T20:40:15.092Z",
+    "label": "escaped",
+    "store": "release 2.3 (stale-cart-badge switched on)",
+    "files": [
+      "tests/journeys.spec.ts"
+    ],
+    "passed": 4,
+    "failed": [],
+    "tests": [
+      "T1 a customer searches and adds a product to the cart @J1",
+      "T2 a signed-in customer places an order @J2",
+      "T3 a customer applies the SAVE10 promo code @J4",
+      "T4 a search that finds nothing says so @J5"
+    ]
+  },
+  {
+    "time": "2026-12-06T20:40:22.359Z",
+    "label": "reproduce-2.3",
+    "store": "release 2.3 (stale-cart-badge switched on)",
+    "files": [
+      "tests/inc-214.spec.ts"
+    ],
+    "passed": 0,
+    "failed": [
+      "T5 removing an item updates the cart badge @J6 @INC-214"
+    ],
+    "tests": [
+      "T5 removing an item updates the cart badge @J6 @INC-214"
+    ]
+  },
+  {
+    "time": "2026-12-06T20:40:24.025Z",
+    "label": "reproduce-2.3.1",
+    "store": "release 2.3.1 (fixed)",
+    "files": [
+      "tests/inc-214.spec.ts"
+    ],
+    "passed": 1,
+    "failed": [],
+    "tests": [
+      "T5 removing an item updates the cart badge @J6 @INC-214"
+    ]
+  },
+  {
+    "time": "2026-12-06T20:40:27.630Z",
+    "label": "test",
+    "store": "release 2.3.1 (fixed)",
+    "files": [
+      "tests/inc-214.spec.ts",
+      "tests/j3-guest-checkout.spec.ts",
+      "tests/journeys.spec.ts"
+    ],
+    "passed": 6,
+    "failed": [],
+    "tests": [
+      "T5 removing an item updates the cart badge @J6 @INC-214",
+      "T6 a guest signs in at checkout and keeps the cart @J3",
+      "T1 a customer searches and adds a product to the cart @J1",
+      "T2 a signed-in customer places an order @J2",
+      "T3 a customer applies the SAVE10 promo code @J4",
+      "T4 a search that finds nothing says so @J5"
+    ]
+  }
+]
