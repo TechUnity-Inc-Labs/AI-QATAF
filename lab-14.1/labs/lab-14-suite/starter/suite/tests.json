@@ -1,0 +1,221 @@
+{
+  "about": "The 24 reference tests in store-tests. Seconds are measured: one run of the whole suite on the author's computer (Playwright 1.63, Chromium). Your times will differ; the proportions will be similar.",
+  "tests": [
+    {
+      "id": "T01",
+      "title": "prices a cart below the free-shipping threshold",
+      "file": "tests/api/cart.spec.ts",
+      "type": "API",
+      "area": "Cart API",
+      "seconds": 0.043,
+      "guards": "Shipping is charged below $50.00"
+    },
+    {
+      "id": "T02",
+      "title": "ships free at exactly $50.00",
+      "file": "tests/api/cart.spec.ts",
+      "type": "API",
+      "area": "Cart API",
+      "seconds": 0.023,
+      "guards": "Free shipping starts at exactly $50.00"
+    },
+    {
+      "id": "T03",
+      "title": "applies SAVE10 with correct rounding",
+      "file": "tests/api/cart.spec.ts",
+      "type": "API",
+      "area": "Cart API",
+      "seconds": 0.019,
+      "guards": "SAVE10 takes 10% off, rounded to the cent"
+    },
+    {
+      "id": "T04",
+      "title": "rejects an unknown promo code",
+      "file": "tests/api/cart.spec.ts",
+      "type": "API",
+      "area": "Cart API",
+      "seconds": 0.015,
+      "guards": "Unknown promo codes are refused"
+    },
+    {
+      "id": "T05",
+      "title": "refuses out-of-stock items",
+      "file": "tests/api/cart.spec.ts",
+      "type": "API",
+      "area": "Cart API",
+      "seconds": 0.013,
+      "guards": "Out-of-stock items cannot be added"
+    },
+    {
+      "id": "T06",
+      "title": "limits each item to 10",
+      "file": "tests/api/cart.spec.ts",
+      "type": "API",
+      "area": "Cart API",
+      "seconds": 0.011,
+      "guards": "No more than 10 of each item"
+    },
+    {
+      "id": "T07",
+      "title": "limits quantity to the stock available",
+      "file": "tests/api/cart.spec.ts",
+      "type": "API",
+      "area": "Cart API",
+      "seconds": 0.009,
+      "guards": "No more than the stock available"
+    },
+    {
+      "id": "T08",
+      "title": "requires sign-in to place an order",
+      "file": "tests/api/orders.spec.ts",
+      "type": "API",
+      "area": "Orders API",
+      "seconds": 0.009,
+      "guards": "Only signed-in customers can order"
+    },
+    {
+      "id": "T09",
+      "title": "rejects a wrong password",
+      "file": "tests/api/orders.spec.ts",
+      "type": "API",
+      "area": "Orders API",
+      "seconds": 0.008,
+      "guards": "A wrong password is refused"
+    },
+    {
+      "id": "T10",
+      "title": "places an order, reduces stock and empties the cart",
+      "file": "tests/api/orders.spec.ts",
+      "type": "API",
+      "area": "Orders API",
+      "seconds": 0.018,
+      "guards": "An order reduces stock and empties the cart"
+    },
+    {
+      "id": "T11",
+      "title": "validates the shipping details",
+      "file": "tests/api/orders.spec.ts",
+      "type": "API",
+      "area": "Orders API",
+      "seconds": 0.011,
+      "guards": "Shipping details are validated"
+    },
+    {
+      "id": "T12",
+      "title": "health check reports ok",
+      "file": "tests/api/products.spec.ts",
+      "type": "API",
+      "area": "Products API",
+      "seconds": 0.007,
+      "guards": "The store reports that it is running"
+    },
+    {
+      "id": "T13",
+      "title": "lists all ten products",
+      "file": "tests/api/products.spec.ts",
+      "type": "API",
+      "area": "Products API",
+      "seconds": 0.006,
+      "guards": "The catalog lists all ten products"
+    },
+    {
+      "id": "T14",
+      "title": "searches by name and description, ignoring case",
+      "file": "tests/api/products.spec.ts",
+      "type": "API",
+      "area": "Products API",
+      "seconds": 0.006,
+      "guards": "Search matches name and description, any case"
+    },
+    {
+      "id": "T15",
+      "title": "filters by category",
+      "file": "tests/api/products.spec.ts",
+      "type": "API",
+      "area": "Products API",
+      "seconds": 0.007,
+      "guards": "Category filter works"
+    },
+    {
+      "id": "T16",
+      "title": "returns 404 for an unknown product",
+      "file": "tests/api/products.spec.ts",
+      "type": "API",
+      "area": "Products API",
+      "seconds": 0.007,
+      "guards": "Unknown products return 404"
+    },
+    {
+      "id": "T17",
+      "title": "a signed-in customer can place an order",
+      "file": "tests/ui/checkout.spec.ts",
+      "type": "UI",
+      "area": "Checkout UI",
+      "seconds": 0.615,
+      "guards": "A customer can place an order in the browser"
+    },
+    {
+      "id": "T18",
+      "title": "checkout shows field errors",
+      "file": "tests/ui/checkout.spec.ts",
+      "type": "UI",
+      "area": "Checkout UI",
+      "seconds": 0.429,
+      "guards": "Checkout shows each field error"
+    },
+    {
+      "id": "T19",
+      "title": "checkout asks guests to sign in",
+      "file": "tests/ui/checkout.spec.ts",
+      "type": "UI",
+      "area": "Checkout UI",
+      "seconds": 0.126,
+      "guards": "Guests are sent to sign in"
+    },
+    {
+      "id": "T20",
+      "title": "shows the catalog",
+      "file": "tests/ui/shop.spec.ts",
+      "type": "UI",
+      "area": "Shop UI",
+      "seconds": 0.11,
+      "guards": "The catalog page shows ten products"
+    },
+    {
+      "id": "T21",
+      "title": "searches for a product",
+      "file": "tests/ui/shop.spec.ts",
+      "type": "UI",
+      "area": "Shop UI",
+      "seconds": 0.181,
+      "guards": "Search works in the browser"
+    },
+    {
+      "id": "T22",
+      "title": "adds a product to the cart from the catalog",
+      "file": "tests/ui/shop.spec.ts",
+      "type": "UI",
+      "area": "Shop UI",
+      "seconds": 0.153,
+      "guards": "Add to cart works from the catalog"
+    },
+    {
+      "id": "T23",
+      "title": "shows out-of-stock items as unavailable",
+      "file": "tests/ui/shop.spec.ts",
+      "type": "UI",
+      "area": "Shop UI",
+      "seconds": 0.106,
+      "guards": "Out-of-stock items show as unavailable"
+    },
+    {
+      "id": "T24",
+      "title": "removing an item updates the cart badge",
+      "file": "tests/ui/shop.spec.ts",
+      "type": "UI",
+      "area": "Shop UI",
+      "seconds": 0.297,
+      "guards": "The cart badge follows the cart"
+    }
+  ]
+}

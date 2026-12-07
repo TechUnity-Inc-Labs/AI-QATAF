@@ -1,0 +1,46 @@
+{
+  "about": "Measured: the whole suite was run once with each of Tinker Supply's six switchable defects turned on (BUGS=<defect> npx playwright test in store-tests). caughtBy lists the tests that failed.",
+  "defects": [
+    {
+      "id": "rename-submit",
+      "what": "The checkout button becomes \"Save order\" and only saves a draft",
+      "caughtBy": [
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "shipping-threshold",
+      "what": "An order of exactly $50.00 is charged shipping",
+      "caughtBy": [
+        "T02"
+      ]
+    },
+    {
+      "id": "discount-rounding",
+      "what": "SAVE10 rounds the discount down to 10 cents",
+      "caughtBy": [
+        "T03"
+      ]
+    },
+    {
+      "id": "slow-search",
+      "what": "Search replies take up to 3 seconds",
+      "caughtBy": []
+    },
+    {
+      "id": "relabel-search",
+      "what": "The search box label changes to \"Find products\"",
+      "caughtBy": [
+        "T21"
+      ]
+    },
+    {
+      "id": "stale-cart-badge",
+      "what": "The cart count does not update after an item is removed",
+      "caughtBy": [
+        "T24"
+      ]
+    }
+  ]
+}

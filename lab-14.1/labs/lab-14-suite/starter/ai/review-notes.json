@@ -1,0 +1,8 @@
+{
+  "about": "Saved output of the suite-review assistant. Its suggestions are recomputed by npm run review from the rules in review-rules.json; these are its notes.",
+  "notes": {
+    "coverage": "These tests add no statement coverage that the kept tests do not already give. Retiring them keeps coverage at 150 of 155 statements.",
+    "neverFailed": "These tests have passed on every one of the last 90 nights. A test that never fails gives no information; consider retiring it.",
+    "cost": "These tests take at least the minimum saving each and catch no defect on their own."
+  }
+}
