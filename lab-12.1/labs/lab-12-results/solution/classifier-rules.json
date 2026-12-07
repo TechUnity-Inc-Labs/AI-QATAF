@@ -1,0 +1,19 @@
+{
+  "about": "Rules the failure classifier applies, in this order. The first rule that matches decides the label.",
+  "environment": [
+    "ECONNREFUSED",
+    "ENOTFOUND",
+    "ETIMEDOUT",
+    "socket hang up",
+    "net::ERR_CONNECTION_REFUSED"
+  ],
+  "flakySignatures": [
+    "net::ERR_ABORTED"
+  ],
+  "flakyHistoryThreshold": 2,
+  "flakyNeedsSignature": true,
+  "testScript": [
+    "waiting for getBy",
+    "waiting for locator"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "products": [
+    { "id": "p1", "name": "Precision Screwdriver Set", "category": "Hand Tools", "price": 24.99, "stock": 40, "description": "32-piece set with magnetic bits and a swivel cap." },
+    { "id": "p2", "name": "Cordless Drill 18V", "category": "Power Tools", "price": 89.00, "stock": 12, "description": "Two-speed drill with two batteries and a charger." },
+    { "id": "p3", "name": "Digital Caliper", "category": "Measuring", "price": 29.50, "stock": 25, "description": "Stainless steel, 0 to 150 mm, with metric and inch readout." },
+    { "id": "p4", "name": "Claw Hammer 16 oz", "category": "Hand Tools", "price": 14.75, "stock": 60, "description": "Fiberglass handle with an anti-vibration grip." },
+    { "id": "p5", "name": "Laser Distance Meter", "category": "Measuring", "price": 49.99, "stock": 8, "description": "Measures up to 50 m with area and volume modes." },
+    { "id": "p6", "name": "Random Orbit Sander", "category": "Power Tools", "price": 64.00, "stock": 0, "description": "Variable speed with dust collection bag." },
+    { "id": "p7", "name": "Safety Glasses", "category": "Safety", "price": 6.50, "stock": 200, "description": "Anti-fog, scratch-resistant lenses." },
+    { "id": "p8", "name": "Work Gloves", "category": "Safety", "price": 9.25, "stock": 150, "description": "Breathable gloves with a reinforced palm." },
+    { "id": "p9", "name": "Tape Measure 8 m", "category": "Measuring", "price": 11.99, "stock": 75, "description": "Auto-lock blade with belt clip." },
+    { "id": "p10", "name": "Adjustable Wrench 10 in", "category": "Hand Tools", "price": 18.40, "stock": 33, "description": "Chrome vanadium steel with a wide jaw." }
+  ],
+  "users": [
+    { "email": "alex@example.com", "password": "Password1!", "name": "Alex" },
+    { "email": "sam@example.com", "password": "Password1!", "name": "Sam" }
+  ],
+  "promoCodes": { "SAVE10": 0.10 }
+}

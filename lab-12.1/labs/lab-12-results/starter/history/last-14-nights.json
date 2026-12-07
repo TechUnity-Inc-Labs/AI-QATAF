@@ -1,0 +1,59 @@
+{
+  "about": "Results of the main branch for the 14 nights before last night. Invented for this lab. f = failed, then passed on retry (flaky); x = failed; . = passed",
+  "nights": [
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "tests": {
+    "api/cart.spec.ts > applies SAVE10 with correct rounding": "..............",
+    "api/cart.spec.ts > limits each item to 10": "..............",
+    "api/cart.spec.ts > limits quantity to the stock available": "..............",
+    "api/cart.spec.ts > prices a cart below the free-shipping threshold": "..............",
+    "api/cart.spec.ts > refuses out-of-stock items": "..............",
+    "api/cart.spec.ts > rejects an unknown promo code": "..............",
+    "api/cart.spec.ts > ships free at exactly $50.00": "..f......f....",
+    "api/orders.spec.ts > places an order, reduces stock and empties the cart": "..............",
+    "api/orders.spec.ts > rejects a wrong password": "..............",
+    "api/orders.spec.ts > requires sign-in to place an order": "..............",
+    "api/orders.spec.ts > validates the shipping details": "..............",
+    "api/products.spec.ts > filters by category": "..............",
+    "api/products.spec.ts > health check reports ok": "..............",
+    "api/products.spec.ts > lists all ten products": "..............",
+    "api/products.spec.ts > returns 404 for an unknown product": "..............",
+    "api/products.spec.ts > searches by name and description, ignoring case": "..............",
+    "ui/checkout.spec.ts > a signed-in customer can place an order": ".....f...f.f.f",
+    "ui/checkout.spec.ts > checkout asks guests to sign in": "..............",
+    "ui/checkout.spec.ts > checkout shows field errors": "..............",
+    "ui/shop.spec.ts > adds a product to the cart from the catalog": "..............",
+    "ui/shop.spec.ts > removing an item updates the cart badge": "..............",
+    "ui/shop.spec.ts > searches for a product": "......f.......",
+    "ui/shop.spec.ts > shows out-of-stock items as unavailable": "..............",
+    "ui/shop.spec.ts > shows the catalog": ".............."
+  },
+  "machineErrors": [
+    {
+      "night": "2026-11-25",
+      "machine": "ci-agent-07",
+      "error": "connect ECONNREFUSED 127.0.0.1:3019",
+      "failures": 24
+    },
+    {
+      "night": "2026-12-01",
+      "machine": "ci-agent-07",
+      "error": "connect ECONNREFUSED 127.0.0.1:3019",
+      "failures": 24
+    }
+  ]
+}

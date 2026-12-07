@@ -1,0 +1,63 @@
+{
+  "night": "2026-12-05",
+  "about": "Last night’s pipeline: the 24 reference tests ran once for each branch waiting to be merged.",
+  "jobs": [
+    {
+      "id": "j1",
+      "branch": "main",
+      "change": "none (nightly baseline)",
+      "author": "-",
+      "machine": "ci-agent-03",
+      "files": []
+    },
+    {
+      "id": "j2",
+      "branch": "feature/free-shipping-refactor",
+      "change": "Tidy the free-shipping rule",
+      "author": "Marco",
+      "machine": "ci-agent-04",
+      "files": [
+        "server.js"
+      ]
+    },
+    {
+      "id": "j3",
+      "branch": "feature/promo-rounding",
+      "change": "Round promo discounts to 10 cents",
+      "author": "Priya",
+      "machine": "ci-agent-05",
+      "files": [
+        "server.js"
+      ]
+    },
+    {
+      "id": "j4",
+      "branch": "feature/checkout-drafts",
+      "change": "Let customers save an order as a draft",
+      "author": "Lena",
+      "machine": "ci-agent-06",
+      "files": [
+        "server.js",
+        "public/app.js"
+      ]
+    },
+    {
+      "id": "j5",
+      "branch": "release/2.4-prep",
+      "change": "none (release candidate check)",
+      "author": "-",
+      "machine": "ci-agent-07",
+      "files": []
+    },
+    {
+      "id": "j6",
+      "branch": "data/spring-prices",
+      "change": "Spring price update",
+      "author": "Sam",
+      "machine": "ci-agent-08",
+      "files": [
+        "data/seed.json"
+      ]
+    }
+  ]
+}

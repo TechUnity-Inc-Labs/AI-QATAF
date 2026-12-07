@@ -1,0 +1,1010 @@
+[
+ {
+  "job": "j1",
+  "test": "api/cart.spec.ts > prices a cart below the free-shipping threshold",
+  "status": "passed",
+  "ms": 28,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/cart.spec.ts > ships free at exactly $50.00",
+  "status": "passed",
+  "ms": 14,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+  "status": "passed",
+  "ms": 10,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/cart.spec.ts > rejects an unknown promo code",
+  "status": "passed",
+  "ms": 11,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/cart.spec.ts > refuses out-of-stock items",
+  "status": "passed",
+  "ms": 9,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/cart.spec.ts > limits each item to 10",
+  "status": "passed",
+  "ms": 7,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/cart.spec.ts > limits quantity to the stock available",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/orders.spec.ts > requires sign-in to place an order",
+  "status": "passed",
+  "ms": 7,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/orders.spec.ts > rejects a wrong password",
+  "status": "passed",
+  "ms": 7,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/orders.spec.ts > places an order, reduces stock and empties the cart",
+  "status": "passed",
+  "ms": 13,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/orders.spec.ts > validates the shipping details",
+  "status": "passed",
+  "ms": 8,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/products.spec.ts > health check reports ok",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/products.spec.ts > lists all ten products",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/products.spec.ts > searches by name and description, ignoring case",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/products.spec.ts > filters by category",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "api/products.spec.ts > returns 404 for an unknown product",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+  "status": "failed",
+  "ms": 252,
+  "error": "Error: page.goto: net::ERR_ABORTED at http://127.0.0.1:3011/product?id=p2\nCall log:\n  - navigating to \"http://127.0.0.1:3011/product?id=p2\", waiting until \"load\"\n  13 |\n  14 |\n> 15 |   await page.goto('/product?id=p2');"
+ },
+ {
+  "job": "j1",
+  "test": "ui/checkout.spec.ts > checkout shows field errors",
+  "status": "passed",
+  "ms": 446,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "ui/checkout.spec.ts > checkout asks guests to sign in",
+  "status": "passed",
+  "ms": 122,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "ui/shop.spec.ts > shows the catalog",
+  "status": "passed",
+  "ms": 93,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "ui/shop.spec.ts > searches for a product",
+  "status": "passed",
+  "ms": 179,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "ui/shop.spec.ts > adds a product to the cart from the catalog",
+  "status": "passed",
+  "ms": 160,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "ui/shop.spec.ts > shows out-of-stock items as unavailable",
+  "status": "passed",
+  "ms": 91,
+  "error": ""
+ },
+ {
+  "job": "j1",
+  "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+  "status": "passed",
+  "ms": 283,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/cart.spec.ts > prices a cart below the free-shipping threshold",
+  "status": "passed",
+  "ms": 25,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/cart.spec.ts > ships free at exactly $50.00",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: expect(received).toBe(expected) // Object.is equality\nExpected: 0\nReceived: 5.99\n  17 |   const { summary } = await (await request.post('/api/cart/items', { data: { productId: 'p8', qty: 4 } })).json(); // 37.00\n  18 |   expect(summary.subtotal).toBe(50);\n> 19 |   expect(summary.shipping).toBe(0);"
+ },
+ {
+  "job": "j2",
+  "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+  "status": "passed",
+  "ms": 29,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/cart.spec.ts > rejects an unknown promo code",
+  "status": "passed",
+  "ms": 10,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/cart.spec.ts > refuses out-of-stock items",
+  "status": "passed",
+  "ms": 8,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/cart.spec.ts > limits each item to 10",
+  "status": "passed",
+  "ms": 18,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/cart.spec.ts > limits quantity to the stock available",
+  "status": "passed",
+  "ms": 10,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/orders.spec.ts > requires sign-in to place an order",
+  "status": "passed",
+  "ms": 9,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/orders.spec.ts > rejects a wrong password",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/orders.spec.ts > places an order, reduces stock and empties the cart",
+  "status": "passed",
+  "ms": 18,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/orders.spec.ts > validates the shipping details",
+  "status": "passed",
+  "ms": 13,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/products.spec.ts > health check reports ok",
+  "status": "passed",
+  "ms": 9,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/products.spec.ts > lists all ten products",
+  "status": "passed",
+  "ms": 7,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/products.spec.ts > searches by name and description, ignoring case",
+  "status": "passed",
+  "ms": 7,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/products.spec.ts > filters by category",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "api/products.spec.ts > returns 404 for an unknown product",
+  "status": "passed",
+  "ms": 4,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+  "status": "passed",
+  "ms": 527,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/checkout.spec.ts > checkout shows field errors",
+  "status": "passed",
+  "ms": 438,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/checkout.spec.ts > checkout asks guests to sign in",
+  "status": "passed",
+  "ms": 120,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/shop.spec.ts > shows the catalog",
+  "status": "passed",
+  "ms": 118,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/shop.spec.ts > searches for a product",
+  "status": "passed",
+  "ms": 180,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/shop.spec.ts > adds a product to the cart from the catalog",
+  "status": "passed",
+  "ms": 150,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/shop.spec.ts > shows out-of-stock items as unavailable",
+  "status": "passed",
+  "ms": 86,
+  "error": ""
+ },
+ {
+  "job": "j2",
+  "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+  "status": "passed",
+  "ms": 253,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/cart.spec.ts > prices a cart below the free-shipping threshold",
+  "status": "passed",
+  "ms": 26,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/cart.spec.ts > ships free at exactly $50.00",
+  "status": "passed",
+  "ms": 14,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: expect(received).toBe(expected) // Object.is equality\nExpected: 2.5\nReceived: 2.4\n  24 |   const { summary, promo } = await (await request.post('/api/cart/promo', { data: { code: 'save10' } })).json();\n  25 |   expect(promo).toBe('SAVE10');\n> 26 |   expect(summary.discount).toBe(2.5); // 10% of 24.99 = 2.499, rounded to 2.50"
+ },
+ {
+  "job": "j3",
+  "test": "api/cart.spec.ts > rejects an unknown promo code",
+  "status": "passed",
+  "ms": 21,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/cart.spec.ts > refuses out-of-stock items",
+  "status": "passed",
+  "ms": 15,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/cart.spec.ts > limits each item to 10",
+  "status": "passed",
+  "ms": 10,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/cart.spec.ts > limits quantity to the stock available",
+  "status": "passed",
+  "ms": 13,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/orders.spec.ts > requires sign-in to place an order",
+  "status": "passed",
+  "ms": 14,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/orders.spec.ts > rejects a wrong password",
+  "status": "passed",
+  "ms": 9,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/orders.spec.ts > places an order, reduces stock and empties the cart",
+  "status": "passed",
+  "ms": 20,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/orders.spec.ts > validates the shipping details",
+  "status": "passed",
+  "ms": 13,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/products.spec.ts > health check reports ok",
+  "status": "passed",
+  "ms": 9,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/products.spec.ts > lists all ten products",
+  "status": "passed",
+  "ms": 9,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/products.spec.ts > searches by name and description, ignoring case",
+  "status": "passed",
+  "ms": 7,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/products.spec.ts > filters by category",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "api/products.spec.ts > returns 404 for an unknown product",
+  "status": "passed",
+  "ms": 8,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+  "status": "passed",
+  "ms": 542,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/checkout.spec.ts > checkout shows field errors",
+  "status": "passed",
+  "ms": 408,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/checkout.spec.ts > checkout asks guests to sign in",
+  "status": "passed",
+  "ms": 109,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/shop.spec.ts > shows the catalog",
+  "status": "passed",
+  "ms": 84,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/shop.spec.ts > searches for a product",
+  "status": "passed",
+  "ms": 144,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/shop.spec.ts > adds a product to the cart from the catalog",
+  "status": "passed",
+  "ms": 159,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/shop.spec.ts > shows out-of-stock items as unavailable",
+  "status": "passed",
+  "ms": 83,
+  "error": ""
+ },
+ {
+  "job": "j3",
+  "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+  "status": "passed",
+  "ms": 255,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/cart.spec.ts > prices a cart below the free-shipping threshold",
+  "status": "passed",
+  "ms": 32,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/cart.spec.ts > ships free at exactly $50.00",
+  "status": "passed",
+  "ms": 15,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+  "status": "passed",
+  "ms": 10,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/cart.spec.ts > rejects an unknown promo code",
+  "status": "passed",
+  "ms": 11,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/cart.spec.ts > refuses out-of-stock items",
+  "status": "passed",
+  "ms": 8,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/cart.spec.ts > limits each item to 10",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/cart.spec.ts > limits quantity to the stock available",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/orders.spec.ts > requires sign-in to place an order",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/orders.spec.ts > rejects a wrong password",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/orders.spec.ts > places an order, reduces stock and empties the cart",
+  "status": "passed",
+  "ms": 10,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/orders.spec.ts > validates the shipping details",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/products.spec.ts > health check reports ok",
+  "status": "passed",
+  "ms": 4,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/products.spec.ts > lists all ten products",
+  "status": "passed",
+  "ms": 4,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/products.spec.ts > searches by name and description, ignoring case",
+  "status": "passed",
+  "ms": 3,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/products.spec.ts > filters by category",
+  "status": "passed",
+  "ms": 4,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "api/products.spec.ts > returns 404 for an unknown product",
+  "status": "passed",
+  "ms": 4,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+  "status": "failed",
+  "ms": 30018,
+  "error": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Place order' })\n  21 |   await page.getByLabel('Street address').fill('1 Main St');\n  22 |   await page.getByLabel('ZIP code').fill('30301');\n> 23 |   await page.getByRole('button', { name: 'Place order' }).click();"
+ },
+ {
+  "job": "j4",
+  "test": "ui/checkout.spec.ts > checkout shows field errors",
+  "status": "failed",
+  "ms": 30025,
+  "error": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Place order' })\n  39 |   await page.goto('/checkout');\n  40 |   await page.getByLabel('ZIP code').fill('ABCDE');\n> 41 |   await page.getByRole('button', { name: 'Place order' }).click();"
+ },
+ {
+  "job": "j4",
+  "test": "ui/checkout.spec.ts > checkout asks guests to sign in",
+  "status": "passed",
+  "ms": 149,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "ui/shop.spec.ts > shows the catalog",
+  "status": "passed",
+  "ms": 119,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "ui/shop.spec.ts > searches for a product",
+  "status": "passed",
+  "ms": 152,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "ui/shop.spec.ts > adds a product to the cart from the catalog",
+  "status": "passed",
+  "ms": 171,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "ui/shop.spec.ts > shows out-of-stock items as unavailable",
+  "status": "passed",
+  "ms": 102,
+  "error": ""
+ },
+ {
+  "job": "j4",
+  "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+  "status": "passed",
+  "ms": 246,
+  "error": ""
+ },
+ {
+  "job": "j5",
+  "test": "api/cart.spec.ts > prices a cart below the free-shipping threshold",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/cart.spec.ts > ships free at exactly $50.00",
+  "status": "failed",
+  "ms": 16,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/cart.spec.ts > rejects an unknown promo code",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/cart.spec.ts > refuses out-of-stock items",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/cart.spec.ts > limits each item to 10",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/cart.spec.ts > limits quantity to the stock available",
+  "status": "failed",
+  "ms": 22,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/orders.spec.ts > requires sign-in to place an order",
+  "status": "failed",
+  "ms": 16,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  4 |\n  5 | test.beforeEach(async ({ request }) => {\n> 6 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/orders.spec.ts > rejects a wrong password",
+  "status": "failed",
+  "ms": 16,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  4 |\n  5 | test.beforeEach(async ({ request }) => {\n> 6 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/orders.spec.ts > places an order, reduces stock and empties the cart",
+  "status": "failed",
+  "ms": 18,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  4 |\n  5 | test.beforeEach(async ({ request }) => {\n> 6 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/orders.spec.ts > validates the shipping details",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  4 |\n  5 | test.beforeEach(async ({ request }) => {\n> 6 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/products.spec.ts > health check reports ok",
+  "status": "failed",
+  "ms": 15,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/products.spec.ts > lists all ten products",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/products.spec.ts > searches by name and description, ignoring case",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/products.spec.ts > filters by category",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "api/products.spec.ts > returns 404 for an unknown product",
+  "status": "failed",
+  "ms": 22,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+  "status": "failed",
+  "ms": 21,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/checkout.spec.ts > checkout shows field errors",
+  "status": "failed",
+  "ms": 20,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/checkout.spec.ts > checkout asks guests to sign in",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/shop.spec.ts > shows the catalog",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/shop.spec.ts > searches for a product",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/shop.spec.ts > adds a product to the cart from the catalog",
+  "status": "failed",
+  "ms": 15,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/shop.spec.ts > shows out-of-stock items as unavailable",
+  "status": "failed",
+  "ms": 13,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j5",
+  "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+  "status": "failed",
+  "ms": 14,
+  "error": "Error: apiRequestContext.post: connect ECONNREFUSED 127.0.0.1:3019\nCall log:\n  - → POST http://127.0.0.1:3019/api/test/reset\n  2 |\n  3 | test.beforeEach(async ({ request }) => {\n> 4 |   await request.post('/api/test/reset');"
+ },
+ {
+  "job": "j6",
+  "test": "api/cart.spec.ts > prices a cart below the free-shipping threshold",
+  "status": "passed",
+  "ms": 23,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/cart.spec.ts > ships free at exactly $50.00",
+  "status": "failed",
+  "ms": 10,
+  "error": "Error: expect(received).toBe(expected) // Object.is equality\nExpected: 50\nReceived: 50.8\n  16 |   await request.post('/api/cart/items', { data: { productId: 'p7', qty: 2 } }); // 13.00\n  17 |   const { summary } = await (await request.post('/api/cart/items', { data: { productId: 'p8', qty: 4 } })).json(); // 37.00\n> 18 |   expect(summary.subtotal).toBe(50);"
+ },
+ {
+  "job": "j6",
+  "test": "api/cart.spec.ts > applies SAVE10 with correct rounding",
+  "status": "passed",
+  "ms": 37,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/cart.spec.ts > rejects an unknown promo code",
+  "status": "passed",
+  "ms": 18,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/cart.spec.ts > refuses out-of-stock items",
+  "status": "passed",
+  "ms": 17,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/cart.spec.ts > limits each item to 10",
+  "status": "passed",
+  "ms": 14,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/cart.spec.ts > limits quantity to the stock available",
+  "status": "passed",
+  "ms": 13,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/orders.spec.ts > requires sign-in to place an order",
+  "status": "passed",
+  "ms": 10,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/orders.spec.ts > rejects a wrong password",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/orders.spec.ts > places an order, reduces stock and empties the cart",
+  "status": "passed",
+  "ms": 12,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/orders.spec.ts > validates the shipping details",
+  "status": "passed",
+  "ms": 8,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/products.spec.ts > health check reports ok",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/products.spec.ts > lists all ten products",
+  "status": "passed",
+  "ms": 5,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/products.spec.ts > searches by name and description, ignoring case",
+  "status": "passed",
+  "ms": 4,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/products.spec.ts > filters by category",
+  "status": "passed",
+  "ms": 6,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "api/products.spec.ts > returns 404 for an unknown product",
+  "status": "passed",
+  "ms": 4,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/checkout.spec.ts > a signed-in customer can place an order",
+  "status": "passed",
+  "ms": 536,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/checkout.spec.ts > checkout shows field errors",
+  "status": "passed",
+  "ms": 388,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/checkout.spec.ts > checkout asks guests to sign in",
+  "status": "passed",
+  "ms": 97,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/shop.spec.ts > shows the catalog",
+  "status": "passed",
+  "ms": 85,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/shop.spec.ts > searches for a product",
+  "status": "passed",
+  "ms": 165,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/shop.spec.ts > adds a product to the cart from the catalog",
+  "status": "passed",
+  "ms": 167,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/shop.spec.ts > shows out-of-stock items as unavailable",
+  "status": "passed",
+  "ms": 89,
+  "error": ""
+ },
+ {
+  "job": "j6",
+  "test": "ui/shop.spec.ts > removing an item updates the cart badge",
+  "status": "passed",
+  "ms": 271,
+  "error": ""
+ }
+]
