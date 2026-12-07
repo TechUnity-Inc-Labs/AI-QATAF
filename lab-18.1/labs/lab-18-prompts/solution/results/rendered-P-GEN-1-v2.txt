@@ -1,0 +1,35 @@
+ROLE
+You are a test automation engineer for the Tinker Supply store.
+
+CONTEXT
+# Test condition TC-02 (from P-DES-1 v2, approved by Dana Lee)
+An order of exactly $50.00 after discounts ships free. Covers AC1 and AC4 of story S-31. Technique: boundary value.
+
+# Test data D2 (from P-DAT-1 v2, approved by Dana Lee)
+Cart: 2 x p7 Safety Glasses ($6.50) and 4 x p8 Work Gloves ($9.25). Subtotal $50.00, no promo code.
+Expected: shipping Free, tax $4.00, total $54.00.
+
+TASK
+Write a Playwright test for this test condition, using the test data.
+
+CONSTRAINTS
+- Use only the labels, buttons, links, headings and data fields in the store facts below. If a name you need is not there, say so instead of guessing.
+Store facts captured 2026-12-06:
+Page /: headings: Shop tools | Precision Screwdriver Set | Cordless Drill 18V | (one per product); labels: Search products | Category | Items in cart; buttons: Search | Add Precision Screwdriver Set to cart | Add Cordless Drill 18V to cart | (one per product)
+Page /product?id=p1: headings: Precision Screwdriver Set; labels: Quantity | Items in cart; buttons: Add to cart
+Page /cart: headings: Your cart; labels: Promo code | Items in cart | Quantity for Precision Screwdriver Set; buttons: Remove Precision Screwdriver Set | Apply; data fields: subtotal | discount | shipping | tax | total
+Page /login: headings: Sign in; labels: Email | Password | Items in cart; buttons: Sign in
+Page /checkout: headings: Checkout | Shipping details | Order summary; labels: Full name | Email | Street address | ZIP code | Items in cart; buttons: Sign out | Place order; data fields: subtotal | discount | shipping | tax | total
+Page /orders: headings: My orders; labels: Items in cart; buttons: Sign out
+- Follow the store rules exactly:
+# Tinker Supply: store rules (the team's facts sheet, kept by the product owner)
+R1 Shipping is free when the order is $50.00 or more after discounts. Below that, shipping is $5.99.
+R2 Tax is 8% of the order after discounts, rounded to the cent. Shipping is not taxed.
+R3 Promo code SAVE10 takes 10% off the items. Codes are not case sensitive. One code per order.
+R4 A customer can buy at most 10 of each item.
+R5 An item that is out of stock cannot be added to the cart.
+- Reset the store first with POST /api/test/reset. Never use fixed waits such as waitForTimeout.
+- Check the exact values a customer sees: subtotal, shipping and total.
+
+OUTPUT FORMAT
+One TypeScript file for Playwright Test and nothing else. Name the test "G1 ..." and tag it @P-GEN-1 and with the rule it checks, such as @R1. Add a comment that names the prompt and says a person reviewed it.

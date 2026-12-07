@@ -1,0 +1,13 @@
+{
+  "release": "2.4.0",
+  "date": "2026-11-28",
+  "tests": { "total": 31, "passed": 29, "failed": 2 },
+  "failedTests": [
+    { "test": "G1 an order of exactly $50.00 ships free", "cause": "product defect", "defect": "DEF-88", "status": "fixed in 2.4.0, retest passed" },
+    { "test": "T7 a customer removes an item from the cart", "cause": "test defect", "status": "test updated, passes" }
+  ],
+  "defects": { "found": 4, "fixed": 3, "open": 1, "openCritical": 0 },
+  "openDefects": [ { "id": "DEF-91", "severity": "minor", "title": "Order history dates show in UTC" } ],
+  "journeyCoverage": { "before": 69, "after": 97, "unit": "percent of production sessions" },
+  "escapedDefectsLastRelease": 1
+}

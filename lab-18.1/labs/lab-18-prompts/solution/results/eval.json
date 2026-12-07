@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-06",
+  "rows": [
+    {
+      "id": "P-DAT-1",
+      "version": 1,
+      "current": false,
+      "pattern": "Test data",
+      "passed": 2,
+      "checks": 6,
+      "failed": [
+        "products-exist",
+        "in-stock",
+        "totals-match",
+        "boundaries"
+      ]
+    },
+    {
+      "id": "P-DAT-1",
+      "version": 2,
+      "current": true,
+      "pattern": "Test data",
+      "passed": 6,
+      "checks": 6,
+      "failed": []
+    },
+    {
+      "id": "P-DES-1",
+      "version": 1,
+      "current": false,
+      "pattern": "Test design",
+      "passed": 0,
+      "checks": 3,
+      "failed": [
+        "json",
+        "schema",
+        "covers-criteria"
+      ]
+    },
+    {
+      "id": "P-DES-1",
+      "version": 2,
+      "current": true,
+      "pattern": "Test design",
+      "passed": 3,
+      "checks": 3,
+      "failed": []
+    },
+    {
+      "id": "P-GEN-1",
+      "version": 1,
+      "current": false,
+      "pattern": "Code generation",
+      "passed": 0,
+      "checks": 4,
+      "failed": [
+        "grounded-ui",
+        "no-fixed-waits",
+        "runs-green",
+        "catches-defect"
+      ]
+    },
+    {
+      "id": "P-GEN-1",
+      "version": 2,
+      "current": true,
+      "pattern": "Code generation",
+      "passed": 4,
+      "checks": 4,
+      "failed": []
+    },
+    {
+      "id": "P-REP-1",
+      "version": 1,
+      "current": false,
+      "pattern": "Reporting",
+      "passed": 0,
+      "checks": 2,
+      "failed": [
+        "word-limit",
+        "numbers-from-input"
+      ]
+    },
+    {
+      "id": "P-REP-1",
+      "version": 2,
+      "current": true,
+      "pattern": "Reporting",
+      "passed": 2,
+      "checks": 2,
+      "failed": []
+    },
+    {
+      "id": "P-TRI-1",
+      "version": 1,
+      "current": false,
+      "pattern": "Triage",
+      "passed": 0,
+      "checks": 5,
+      "failed": [
+        "json",
+        "schema",
+        "categories",
+        "evidence-quoted",
+        "all-failures"
+      ]
+    },
+    {
+      "id": "P-TRI-1",
+      "version": 2,
+      "current": true,
+      "pattern": "Triage",
+      "passed": 5,
+      "checks": 5,
+      "failed": []
+    }
+  ],
+  "version1": {
+    "passed": 2,
+    "checks": 20
+  },
+  "current": {
+    "passed": 20,
+    "checks": 20
+  }
+}
