@@ -1,0 +1,21 @@
+{
+  "seed": 1010,
+  "typicalRows": 500,
+  "sampleSize": 20,
+  "freeShippingFrom": 50,
+  "maxQtyPerItem": 10,
+  "factors": {
+    "amount": ["under-50", "exactly-50", "over-50"],
+    "promo": ["none", "SAVE10", "invalid"],
+    "quantity": ["one-each", "several", "max-10", "over-max-11"],
+    "zip": ["plain", "leading-zero", "four-digits"],
+    "name": ["plain", "apostrophe", "accented", "very-long"],
+    "email": ["plain", "plus-sign", "upper-case"]
+  },
+  "values": {
+    "zip": { "plain": "60614", "leading-zero": "02134", "four-digits": "2134" },
+    "name": { "plain": "Dana Whitfield", "apostrophe": "Shay O'Neill", "accented": "José Muñoz Peña", "very-long": "Maximiliana Alexandrina Featherstonehaugh-Worthington the Third" },
+    "email": { "plain": "dana.whitfield@example.test", "plus-sign": "dana+orders@example.test", "upper-case": "DANA.WHITFIELD@EXAMPLE.TEST" },
+    "promo": { "none": null, "SAVE10": "SAVE10", "invalid": "SAVE99" }
+  }
+}

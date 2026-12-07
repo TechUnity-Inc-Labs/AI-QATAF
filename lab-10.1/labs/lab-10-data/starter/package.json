@@ -1,0 +1,22 @@
+{
+  "name": "lab-10-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-QATAF Lab 10.1: make privacy-safe test data with edge cases, then shrink it without losing coverage",
+  "scripts": {
+    "test": "playwright test",
+    "scan": "node scripts/scan.js",
+    "mask": "node scripts/mask.js",
+    "links": "node scripts/links.js",
+    "generate": "node scripts/generate.js typical",
+    "edges": "node scripts/generate.js edges",
+    "minimize": "node scripts/minimize.js",
+    "break:shipping": "node scripts/run-with-bug.js shipping-threshold",
+    "add:ai": "node scripts/add-ai.js",
+    "leakcheck": "node scripts/leakcheck.js",
+    "provenance": "node scripts/provenance.js",
+    "report": "playwright show-report",
+    "reset": "node scripts/reset.js"
+  },
+  "devDependencies": { "@playwright/test": "1.65.2" }
+}

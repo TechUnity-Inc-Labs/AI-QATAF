@@ -1,0 +1,711 @@
+[
+  {
+    "id": "E-0001",
+    "source": "edge",
+    "factors": {
+      "amount": "under-50",
+      "promo": "none",
+      "quantity": "one-each",
+      "zip": "plain",
+      "name": "plain",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p4",
+        "name": "Claw Hammer 16 oz",
+        "price": 14.75,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Dana Whitfield",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0080",
+    "source": "edge",
+    "factors": {
+      "amount": "under-50",
+      "promo": "SAVE10",
+      "quantity": "one-each",
+      "zip": "plain",
+      "name": "accented",
+      "email": "plus-sign"
+    },
+    "items": [
+      {
+        "productId": "p8",
+        "name": "Work Gloves",
+        "price": 9.25,
+        "qty": 1
+      },
+      {
+        "productId": "p10",
+        "name": "Adjustable Wrench 10 in",
+        "price": 18.4,
+        "qty": 1
+      }
+    ],
+    "promo": "SAVE10",
+    "customer": {
+      "fullName": "José Muñoz Peña",
+      "email": "dana+orders@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0125",
+    "source": "edge",
+    "factors": {
+      "amount": "under-50",
+      "promo": "SAVE10",
+      "quantity": "several",
+      "zip": "leading-zero",
+      "name": "apostrophe",
+      "email": "plus-sign"
+    },
+    "items": [
+      {
+        "productId": "p7",
+        "name": "Safety Glasses",
+        "price": 6.5,
+        "qty": 7
+      },
+      {
+        "productId": "p8",
+        "name": "Work Gloves",
+        "price": 9.25,
+        "qty": 1
+      }
+    ],
+    "promo": "SAVE10",
+    "customer": {
+      "fullName": "Shay O'Neill",
+      "email": "dana+orders@example.test",
+      "address": "1 Test Street",
+      "zip": "02134"
+    }
+  },
+  {
+    "id": "E-0150",
+    "source": "edge",
+    "factors": {
+      "amount": "under-50",
+      "promo": "invalid",
+      "quantity": "one-each",
+      "zip": "plain",
+      "name": "apostrophe",
+      "email": "upper-case"
+    },
+    "items": [
+      {
+        "productId": "p5",
+        "name": "Laser Distance Meter",
+        "price": 49.99,
+        "qty": 1
+      }
+    ],
+    "promo": "SAVE99",
+    "customer": {
+      "fullName": "Shay O'Neill",
+      "email": "DANA.WHITFIELD@EXAMPLE.TEST",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0179",
+    "source": "edge",
+    "factors": {
+      "amount": "under-50",
+      "promo": "invalid",
+      "quantity": "one-each",
+      "zip": "four-digits",
+      "name": "very-long",
+      "email": "plus-sign"
+    },
+    "items": [
+      {
+        "productId": "p5",
+        "name": "Laser Distance Meter",
+        "price": 49.99,
+        "qty": 1
+      }
+    ],
+    "promo": "SAVE99",
+    "customer": {
+      "fullName": "Maximiliana Alexandrina Featherstonehaugh-Worthington the Third",
+      "email": "dana+orders@example.test",
+      "address": "1 Test Street",
+      "zip": "2134"
+    }
+  },
+  {
+    "id": "E-0220",
+    "source": "edge",
+    "factors": {
+      "amount": "exactly-50",
+      "promo": "none",
+      "quantity": "several",
+      "zip": "plain",
+      "name": "apostrophe",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p7",
+        "name": "Safety Glasses",
+        "price": 6.5,
+        "qty": 2
+      },
+      {
+        "productId": "p8",
+        "name": "Work Gloves",
+        "price": 9.25,
+        "qty": 4
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Shay O'Neill",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0238",
+    "source": "edge",
+    "factors": {
+      "amount": "exactly-50",
+      "promo": "none",
+      "quantity": "several",
+      "zip": "leading-zero",
+      "name": "very-long",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p7",
+        "name": "Safety Glasses",
+        "price": 6.5,
+        "qty": 2
+      },
+      {
+        "productId": "p8",
+        "name": "Work Gloves",
+        "price": 9.25,
+        "qty": 4
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Maximiliana Alexandrina Featherstonehaugh-Worthington the Third",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "02134"
+    }
+  },
+  {
+    "id": "E-0249",
+    "source": "edge",
+    "factors": {
+      "amount": "exactly-50",
+      "promo": "none",
+      "quantity": "several",
+      "zip": "four-digits",
+      "name": "accented",
+      "email": "upper-case"
+    },
+    "items": [
+      {
+        "productId": "p7",
+        "name": "Safety Glasses",
+        "price": 6.5,
+        "qty": 2
+      },
+      {
+        "productId": "p8",
+        "name": "Work Gloves",
+        "price": 9.25,
+        "qty": 4
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "José Muñoz Peña",
+      "email": "DANA.WHITFIELD@EXAMPLE.TEST",
+      "address": "1 Test Street",
+      "zip": "2134"
+    }
+  },
+  {
+    "id": "E-0254",
+    "source": "edge",
+    "factors": {
+      "amount": "exactly-50",
+      "promo": "invalid",
+      "quantity": "several",
+      "zip": "plain",
+      "name": "plain",
+      "email": "plus-sign"
+    },
+    "items": [
+      {
+        "productId": "p7",
+        "name": "Safety Glasses",
+        "price": 6.5,
+        "qty": 2
+      },
+      {
+        "productId": "p8",
+        "name": "Work Gloves",
+        "price": 9.25,
+        "qty": 4
+      }
+    ],
+    "promo": "SAVE99",
+    "customer": {
+      "fullName": "Dana Whitfield",
+      "email": "dana+orders@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0325",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "none",
+      "quantity": "several",
+      "zip": "plain",
+      "name": "plain",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p2",
+        "name": "Cordless Drill 18V",
+        "price": 89,
+        "qty": 7
+      },
+      {
+        "productId": "p3",
+        "name": "Digital Caliper",
+        "price": 29.5,
+        "qty": 7
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Dana Whitfield",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0367",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "none",
+      "quantity": "max-10",
+      "zip": "plain",
+      "name": "accented",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Digital Caliper",
+        "price": 29.5,
+        "qty": 3
+      },
+      {
+        "productId": "p9",
+        "name": "Tape Measure 8 m",
+        "price": 11.99,
+        "qty": 10
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "José Muñoz Peña",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0388",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "none",
+      "quantity": "max-10",
+      "zip": "four-digits",
+      "name": "apostrophe",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p9",
+        "name": "Tape Measure 8 m",
+        "price": 11.99,
+        "qty": 8
+      },
+      {
+        "productId": "p10",
+        "name": "Adjustable Wrench 10 in",
+        "price": 18.4,
+        "qty": 10
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Shay O'Neill",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "2134"
+    }
+  },
+  {
+    "id": "E-0401",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "none",
+      "quantity": "over-max-11",
+      "zip": "plain",
+      "name": "apostrophe",
+      "email": "plus-sign"
+    },
+    "items": [
+      {
+        "productId": "p10",
+        "name": "Adjustable Wrench 10 in",
+        "price": 18.4,
+        "qty": 11
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Shay O'Neill",
+      "email": "dana+orders@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0408",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "none",
+      "quantity": "over-max-11",
+      "zip": "plain",
+      "name": "very-long",
+      "email": "upper-case"
+    },
+    "items": [
+      {
+        "productId": "p5",
+        "name": "Laser Distance Meter",
+        "price": 49.99,
+        "qty": 11
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Maximiliana Alexandrina Featherstonehaugh-Worthington the Third",
+      "email": "DANA.WHITFIELD@EXAMPLE.TEST",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0447",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "SAVE10",
+      "quantity": "one-each",
+      "zip": "leading-zero",
+      "name": "plain",
+      "email": "upper-case"
+    },
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Precision Screwdriver Set",
+        "price": 24.99,
+        "qty": 1
+      },
+      {
+        "productId": "p5",
+        "name": "Laser Distance Meter",
+        "price": 49.99,
+        "qty": 1
+      }
+    ],
+    "promo": "SAVE10",
+    "customer": {
+      "fullName": "Dana Whitfield",
+      "email": "DANA.WHITFIELD@EXAMPLE.TEST",
+      "address": "1 Test Street",
+      "zip": "02134"
+    }
+  },
+  {
+    "id": "E-0516",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "SAVE10",
+      "quantity": "max-10",
+      "zip": "plain",
+      "name": "very-long",
+      "email": "upper-case"
+    },
+    "items": [
+      {
+        "productId": "p9",
+        "name": "Tape Measure 8 m",
+        "price": 11.99,
+        "qty": 10
+      },
+      {
+        "productId": "p10",
+        "name": "Adjustable Wrench 10 in",
+        "price": 18.4,
+        "qty": 8
+      }
+    ],
+    "promo": "SAVE10",
+    "customer": {
+      "fullName": "Maximiliana Alexandrina Featherstonehaugh-Worthington the Third",
+      "email": "DANA.WHITFIELD@EXAMPLE.TEST",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "E-0565",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "SAVE10",
+      "quantity": "over-max-11",
+      "zip": "four-digits",
+      "name": "plain",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p2",
+        "name": "Cordless Drill 18V",
+        "price": 89,
+        "qty": 11
+      }
+    ],
+    "promo": "SAVE10",
+    "customer": {
+      "fullName": "Dana Whitfield",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "2134"
+    }
+  },
+  {
+    "id": "E-0662",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "invalid",
+      "quantity": "max-10",
+      "zip": "leading-zero",
+      "name": "plain",
+      "email": "plus-sign"
+    },
+    "items": [
+      {
+        "productId": "p2",
+        "name": "Cordless Drill 18V",
+        "price": 89,
+        "qty": 10
+      },
+      {
+        "productId": "p7",
+        "name": "Safety Glasses",
+        "price": 6.5,
+        "qty": 1
+      }
+    ],
+    "promo": "SAVE99",
+    "customer": {
+      "fullName": "Dana Whitfield",
+      "email": "dana+orders@example.test",
+      "address": "1 Test Street",
+      "zip": "02134"
+    }
+  },
+  {
+    "id": "E-0703",
+    "source": "edge",
+    "factors": {
+      "amount": "over-50",
+      "promo": "invalid",
+      "quantity": "over-max-11",
+      "zip": "leading-zero",
+      "name": "accented",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p2",
+        "name": "Cordless Drill 18V",
+        "price": 89,
+        "qty": 11
+      }
+    ],
+    "promo": "SAVE99",
+    "customer": {
+      "fullName": "José Muñoz Peña",
+      "email": "dana.whitfield@example.test",
+      "address": "1 Test Street",
+      "zip": "02134"
+    }
+  },
+  {
+    "id": "A-01",
+    "source": "ai",
+    "why": "Three different products in one cart, just over the free-shipping line with the promo code",
+    "factors": {
+      "amount": "over-50",
+      "promo": "SAVE10",
+      "quantity": "one-each",
+      "zip": "plain",
+      "name": "accented",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Digital Caliper",
+        "price": 29.5,
+        "qty": 1
+      },
+      {
+        "productId": "p4",
+        "name": "Claw Hammer 16 oz",
+        "price": 14.75,
+        "qty": 1
+      },
+      {
+        "productId": "p9",
+        "name": "Tape Measure 8 m",
+        "price": 11.99,
+        "qty": 1
+      }
+    ],
+    "promo": "SAVE10",
+    "customer": {
+      "fullName": "Zoë Ångström-Lee",
+      "email": "zoe.lee@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "A-03",
+    "source": "ai",
+    "why": "Lowest possible ZIP code, which starts with two zeros",
+    "factors": {
+      "amount": "under-50",
+      "promo": "none",
+      "quantity": "several",
+      "zip": "leading-zero",
+      "name": "plain",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p8",
+        "name": "Work Gloves",
+        "price": 9.25,
+        "qty": 3
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Lee Park",
+      "email": "lee.park@example.test",
+      "address": "1 Test Street",
+      "zip": "00501"
+    }
+  },
+  {
+    "id": "A-05",
+    "source": "ai",
+    "why": "Name with spaces before and after it, as people sometimes paste",
+    "factors": {
+      "amount": "under-50",
+      "promo": "none",
+      "quantity": "several",
+      "zip": "plain",
+      "name": "plain",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p10",
+        "name": "Adjustable Wrench 10 in",
+        "price": 18.4,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "  Kim Novak  ",
+      "email": "kim.novak@example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  },
+  {
+    "id": "A-06",
+    "source": "ai",
+    "why": "Email address on a subdomain",
+    "factors": {
+      "amount": "over-50",
+      "promo": "none",
+      "quantity": "max-10",
+      "zip": "plain",
+      "name": "plain",
+      "email": "plain"
+    },
+    "items": [
+      {
+        "productId": "p7",
+        "name": "Safety Glasses",
+        "price": 6.5,
+        "qty": 10
+      }
+    ],
+    "promo": null,
+    "customer": {
+      "fullName": "Sam Ortiz",
+      "email": "sam@mail.example.test",
+      "address": "1 Test Street",
+      "zip": "60614"
+    }
+  }
+]
