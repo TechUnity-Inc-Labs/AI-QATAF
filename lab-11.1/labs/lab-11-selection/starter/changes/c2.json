@@ -1,0 +1,9 @@
+{
+  "id": "c2",
+  "day": "Tuesday",
+  "author": "Marco",
+  "title": "Tidy the free-shipping rule",
+  "file": "server.js",
+  "find": "afterDiscount >= RULES.freeShippingFrom;",
+  "replace": "afterDiscount > RULES.freeShippingFrom;"
+}

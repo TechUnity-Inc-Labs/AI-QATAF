@@ -1,0 +1,20 @@
+// Step 4: show which tests the selector would pick for one change. Nothing is run.
+const fs = require('fs');
+const S = require('../lib/store');
+const { select } = require('../lib/select');
+const id = process.argv[2] || 'c1';
+const c = S.readChange(id);
+const s = select(c);
+const times = fs.existsSync('results/timings.json') ? JSON.parse(fs.readFileSync('results/timings.json', 'utf8')) : {};
+const full = Object.values(times).reduce((a, b) => a + b, 0);
+const sel = s.tests.reduce((a, t) => a + (times[t] || 0), 0);
+console.log(`\nCHANGE ${c.id} (${c.day}, ${c.author}): ${c.title}`);
+console.log(`  File changed:  demo-store\\${c.file.replace(/\//g, '\\')}`);
+console.log(`  Before:        ${c.find}`);
+console.log(`  After:         ${c.replace}`);
+console.log(`  Analysis:      ${s.how}`);
+console.log(`  Touchpoints:   ${s.touch.length ? s.touch.join(', ') : '(none)'}`);
+if (s.rule) console.log(`  Rule:          files under ${s.rule} always run the full suite`);
+console.log(`\nSELECTED ${s.tests.length} of 24 tests` + (full ? `: about ${S.sec(sel)} of ${S.sec(full)} test time.` : '.'));
+for (const t of s.tests) console.log(`  ${t}`);
+console.log('');

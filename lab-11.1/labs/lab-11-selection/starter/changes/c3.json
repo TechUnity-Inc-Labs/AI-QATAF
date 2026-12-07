@@ -1,0 +1,9 @@
+{
+  "id": "c3",
+  "day": "Wednesday",
+  "author": "Lena",
+  "title": "Rename the checkout button to Confirm order",
+  "file": "public/checkout.html",
+  "find": ">Place order</button>",
+  "replace": ">Confirm order</button>"
+}

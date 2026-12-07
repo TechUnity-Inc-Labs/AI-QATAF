@@ -1,0 +1,16 @@
+{
+  "name": "lab-11-selection",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-QATAF Lab 11.1: run change-based test selection in shadow mode and compare it with the full suite",
+  "scripts": {
+    "full": "node scripts/full.js",
+    "map": "node scripts/map.js",
+    "select": "node scripts/select.js",
+    "shadow": "node scripts/shadow.js",
+    "rule": "node scripts/rule.js",
+    "verdict": "node scripts/verdict.js",
+    "reset": "node scripts/reset.js"
+  },
+  "devDependencies": { "@playwright/test": "1.65.2" }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "c6",
+  "day": "Friday",
+  "author": "Marco",
+  "title": "Trim spaces in product search",
+  "file": "server.js",
+  "find": "const q = (url.searchParams.get('q') || '').trim().toLowerCase();",
+  "replace": "const q = (url.searchParams.get('q') || '').toLowerCase().trim();"
+}

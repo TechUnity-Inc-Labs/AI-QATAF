@@ -1,0 +1,11 @@
+{
+  "changes": 6,
+  "testsSelected": 65,
+  "testsInFullRuns": 144,
+  "selectedSeconds": 8.5,
+  "fullSeconds": 11.7,
+  "timeSavedPercent": 27,
+  "failuresFound": 4,
+  "failuresMissed": 0,
+  "verdict": "READY FOR A TRIAL"
+}

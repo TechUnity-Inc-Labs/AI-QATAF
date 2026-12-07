@@ -1,0 +1,9 @@
+{
+  "id": "c1",
+  "day": "Monday",
+  "author": "Priya",
+  "title": "Make the sign-in error message friendlier",
+  "file": "server.js",
+  "find": "Email or password is incorrect",
+  "replace": "That email and password do not match"
+}

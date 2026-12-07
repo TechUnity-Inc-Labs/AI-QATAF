@@ -1,0 +1,9 @@
+{
+  "id": "c4",
+  "day": "Thursday",
+  "author": "Sam",
+  "title": "Spring price update for work gloves",
+  "file": "data/seed.json",
+  "find": "\"price\": 9.25",
+  "replace": "\"price\": 9.45"
+}
