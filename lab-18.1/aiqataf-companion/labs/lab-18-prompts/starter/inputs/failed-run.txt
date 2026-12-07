@@ -1,0 +1,22 @@
+Nightly run 2026-11-24 02:00, store build 2.4.0-rc2, 31 tests: 28 passed, 3 failed
+
+--- FAILED 1 of 3: G1 an order of exactly $50.00 ships free @P-GEN-1 @R1
+tests/generated/g1.spec.ts:19
+Error: expect(locator).toHaveText(expected) failed
+Locator: locator('[data-field="shipping"]')
+Expected: "Free"
+Received: "$5.99"
+Retries: none. The same test passed on build 2.4.0-rc1.
+Change log for rc2: "Refactor shipping calculation (PR 412)".
+
+--- FAILED 2 of 3: T4 a search that finds nothing says so @J5
+tests/journeys.spec.ts:43
+Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3000/
+The store process exited 4 seconds before this test: "FATAL: out of disk space on /var/log".
+Tests before and after this one in the same run also could not connect.
+
+--- FAILED 3 of 3: T7 a customer removes an item from the cart @J6
+tests/cart.spec.ts:12
+Error: locator.click: Timeout 10000ms exceeded.
+Call log: waiting for getByRole('button', { name: 'Delete Tape Measure 8 m' })
+The cart page shows a button named "Remove Tape Measure 8 m". The button text was changed in PR 398 on 2026-11-20.

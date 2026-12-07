@@ -1,0 +1,5 @@
+[
+  { "test": "G1 an order of exactly $50.00 ships free @P-GEN-1 @R1", "category": "product defect", "evidence": "Change log for rc2: \"Refactor shipping calculation (PR 412)\".", "nextStep": "Raise a defect against PR 412: an order of exactly $50.00 is charged $5.99 shipping, which breaks rule R1. Keep the test as it is." },
+  { "test": "T4 a search that finds nothing says so @J5", "category": "environment", "evidence": "The store process exited 4 seconds before this test: \"FATAL: out of disk space on /var/log\".", "nextStep": "Free disk space on the test machine and rerun. The test itself needs no change." },
+  { "test": "T7 a customer removes an item from the cart @J6", "category": "test defect", "evidence": "The cart page shows a button named \"Remove Tape Measure 8 m\". The button text was changed in PR 398 on 2026-11-20.", "nextStep": "Update the test to the new button name, Remove Tape Measure 8 m, after a person confirms the rename was intended." }
+]

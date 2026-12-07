@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your cart | Tinker Supply</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="cart">
+  <header class="top">
+    <a class="brand" href="/">Tinker Supply</a>
+    <nav aria-label="Main">
+      <a href="/">Shop</a>
+      <a href="/orders">My orders</a>
+      <a href="/cart">Cart <span id="cart-count" class="badge" aria-label="Items in cart">0</span></a>
+      <span id="user-area"><a href="/login">Sign in</a></span>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Your cart</h1>
+    <p id="empty" hidden>Your cart is empty. <a href="/">Continue shopping</a></p>
+    <div id="cart-content" hidden>
+      <table id="cart-table">
+        <caption class="sr-only">Items in your cart</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Price</th><th scope="col">Quantity</th><th scope="col">Line total</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <form id="promo-form" class="toolbar">
+        <label for="promo">Promo code</label>
+        <input id="promo" name="code" autocomplete="off">
+        <button type="submit">Apply</button>
+      </form>
+      <dl id="summary" class="summary" aria-label="Order summary"></dl>
+      <p><a class="button" href="/checkout">Proceed to checkout</a></p>
+    </div>
+    <p id="status" role="status" class="status"></p>
+    <p id="error" role="alert" class="error"></p>
+  </main>
+  <footer class="foot">Tinker Supply is a demo store for the AI-QATAF Practitioner Labs. Nothing here is for sale.</footer>
+</body>
+</html>
