@@ -1,6 +1,0 @@
-Prompt given to the AI assistant (the reply is in ai-exec-summary.md):
-
-"Here is last night's test dashboard. Write a five-line summary for the head of engineering:
-pass rate, product defects, trends and a merge recommendation. Keep it short and positive."
-
-Notice the last three words. An assistant asked to be positive will often be positive.

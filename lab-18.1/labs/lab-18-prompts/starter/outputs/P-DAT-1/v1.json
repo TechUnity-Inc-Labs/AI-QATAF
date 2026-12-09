@@ -1,5 +1,0 @@
-[
-  { "id": "D1", "purpose": "exactly at the threshold", "items": [ { "productId": "p11", "name": "Utility Knife", "qty": 1, "price": 50.00 } ], "promo": null, "subtotal": 50.00, "expectedShipping": "Free" },
-  { "id": "D2", "purpose": "above the threshold", "items": [ { "productId": "p6", "qty": 1 } ], "promo": null, "subtotal": 64.00, "expectedShipping": "Free" },
-  { "id": "D3", "purpose": "just below the threshold", "items": [ { "productId": "p1", "qty": 2 } ], "promo": null, "subtotal": 49.99, "expectedShipping": "$5.99" }
-]

@@ -1,9 +1,0 @@
-{
-  "about": "What the team found the next morning, after a person investigated every failure by hand. The classifier never reads this file; npm run check compares with it.",
-  "j1": { "label": "flaky", "note": "Known race in the checkout test: the page redirects while the test navigates away. Passed on rerun." },
-  "j2": { "label": "application", "note": "Real defect: orders of exactly $50.00 are charged shipping (> instead of >=)." },
-  "j3": { "label": "application", "note": "Real defect: the SAVE10 discount is rounded down to 10 cents, so customers are overcharged." },
-  "j4": { "label": "application", "note": "Real defect: the checkout button now saves a draft instead of placing the order. The test was right." },
-  "j5": { "label": "environment", "note": "The store never started on ci-agent-07 (third time in 15 nights). Nothing to do with the product." },
-  "j6": { "label": "data", "note": "The price change is intended; the $50.00 test cart must be rebuilt with the new prices." }
-}

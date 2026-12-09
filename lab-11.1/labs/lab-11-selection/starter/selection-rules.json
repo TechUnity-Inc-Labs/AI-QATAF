@@ -1,4 +1,0 @@
-{
-  "about": "Rules for the change-based selector. runAllWhenChanged: any changed file whose path starts with one of these runs the full suite.",
-  "runAllWhenChanged": []
-}

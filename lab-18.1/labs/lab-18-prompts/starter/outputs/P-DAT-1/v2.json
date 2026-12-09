@@ -1,6 +1,0 @@
-[
-  { "id": "D1", "purpose": "just below $50.00", "items": [ { "productId": "p5", "qty": 1 } ], "promo": null, "subtotal": 49.99, "expectedShipping": "$5.99" },
-  { "id": "D2", "purpose": "exactly $50.00", "items": [ { "productId": "p7", "qty": 2 }, { "productId": "p8", "qty": 4 } ], "promo": null, "subtotal": 50.00, "expectedShipping": "Free" },
-  { "id": "D3", "purpose": "just above $50.00", "items": [ { "productId": "p4", "qty": 1 }, { "productId": "p9", "qty": 3 } ], "promo": null, "subtotal": 50.72, "expectedShipping": "Free" },
-  { "id": "D4", "purpose": "SAVE10 takes the order below $50.00", "items": [ { "productId": "p10", "qty": 3 } ], "promo": "SAVE10", "subtotal": 55.20, "expectedShipping": "$5.99" }
-]

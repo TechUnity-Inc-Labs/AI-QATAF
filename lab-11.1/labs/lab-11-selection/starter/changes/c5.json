@@ -1,9 +1,0 @@
-{
-  "id": "c5",
-  "day": "Friday",
-  "author": "Priya",
-  "title": "Soften the button color",
-  "file": "public/styles.css",
-  "find": "button:disabled { background: #8a8a8a; border-color: #8a8a8a;",
-  "replace": "button:disabled { background: #9a9a9a; border-color: #9a9a9a;"
-}

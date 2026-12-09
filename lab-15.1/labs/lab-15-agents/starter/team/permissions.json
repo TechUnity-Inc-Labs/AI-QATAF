@@ -1,6 +1,0 @@
-{
-  "note": "What each agent may do. Anything not listed is denied.",
-  "planner": { "read": ["requirements/", "tests/", "the running store"], "write": ["specs/"] },
-  "generator": { "read": ["specs/", "tests/", "the running store"], "write": ["tests/"] },
-  "healer": { "read": ["tests/", "results/", "the running store"], "write": ["tests/"] }
-}

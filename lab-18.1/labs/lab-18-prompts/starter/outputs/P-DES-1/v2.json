@@ -1,9 +1,0 @@
-[
-  { "id": "TC-01", "condition": "An order of $49.99 after discounts pays $5.99 shipping", "technique": "boundary value", "priority": "high", "covers": ["AC2"] },
-  { "id": "TC-02", "condition": "An order of exactly $50.00 after discounts ships free", "technique": "boundary value", "priority": "high", "covers": ["AC1", "AC4"] },
-  { "id": "TC-03", "condition": "An order just above $50.00 ships free", "technique": "boundary value", "priority": "medium", "covers": ["AC1", "AC4"] },
-  { "id": "TC-04", "condition": "SAVE10 takes an order of $55.20 to $49.68, which pays $5.99 shipping", "technique": "boundary value", "priority": "high", "covers": ["AC3", "AC2"] },
-  { "id": "TC-05", "condition": "SAVE10 on an order that stays at $50.00 or more after the discount still ships free", "technique": "equivalence partitioning", "priority": "medium", "covers": ["AC3", "AC1"] },
-  { "id": "TC-06", "condition": "Removing an item that takes the order below $50.00 brings shipping back to $5.99", "technique": "equivalence partitioning", "priority": "medium", "covers": ["AC2"] },
-  { "id": "TC-07", "condition": "Is shipping charged on an empty cart? The rules do not say", "technique": "equivalence partitioning", "priority": "question", "covers": ["AC2"] }
-]

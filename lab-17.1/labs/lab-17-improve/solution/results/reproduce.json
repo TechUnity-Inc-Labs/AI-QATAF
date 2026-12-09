@@ -1,5 +1,0 @@
-{
-  "test": "tests/inc-214.spec.ts",
-  "failsOnDefect": true,
-  "passesOnFix": true
-}
